@@ -1,10 +1,10 @@
 {
   "time": "2026-12-20T14:14:27.9590261Z",
-  "file": "Gaea-3.0.0.3000-简体中文维护包-v1.1.5.zip",
+  "file": "Gaea-3.0.0.3000-zh-CN-v1.1.5.zip",
   "sha256": "5E5D258EBDB92662548E718DC95E30FAD9B11AF9BC25B62521B52B009A270706",
   "bytes": 377432,
   "entries": 26,
   "packageVersion": "1.1.5",
   "gaeaVersion": "3.0.0.3000",
-  "source": "release/Gaea-3.0.0.3000-简体中文维护包-v1.1.5.zip"
+  "source": "release/Gaea-3.0.0.3000-zh-CN-v1.1.5.zip"
 }

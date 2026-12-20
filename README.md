@@ -31,10 +31,10 @@
 | 汉化包版本 | `v1.1.5` |
 | Gaea 原版版本 | `3.0.0.3000` |
 | 语言 | `zh-CN` |
-| 发布包 | `Gaea-3.0.0.3000-简体中文维护包-v1.1.5.zip` |
+| Release 资产 | `Gaea-3.0.0.3000-zh-CN-v1.1.5.zip` |
 | 安装方式 | 外置词典、启动器和诊断工具，不修改 Gaea 原版文件 |
 
-前往 [GitHub Releases](https://github.com/jiudaimu/gaea3-chinese-localization/releases) 下载发布包。Release 中同时提供 SHA-256 校验文件。
+前往 [GitHub Releases](https://github.com/jiudaimu/gaea3-chinese-localization/releases) 下载发布包。Release 中同时提供 SHA-256 校验文件；ZIP 内部仍保留完整的简体中文包名称。
 
 ## 这份维护包包含什么
 
@@ -50,7 +50,7 @@
 ## 安装
 
 1. 关闭 Gaea 3。
-2. 下载 Release 中的 `Gaea-3.0.0.3000-简体中文维护包-v1.1.5.zip` 并解压。
+2. 下载 Release 中的 `Gaea-3.0.0.3000-zh-CN-v1.1.5.zip` 并解压。
 3. 以管理员身份运行 `安装或修复中文.cmd`。
 4. 使用桌面或开始菜单中的 **Gaea 3（中文）** 启动。
 5. 中文帮助可从 **Gaea 3 中文帮助** 快捷方式打开。
