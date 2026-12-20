@@ -1,0 +1,4629 @@
+[
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/toolbar.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/copynodewindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/misc/regioncontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/images/gaea_logo_white@2x.png",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qdial.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/editorcontrols/stacklayers.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/terminalarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/turntablewindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/editorcontrols/mixereditor/layereditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/subareas/savablesarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/windows/plain.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/images/splash@2x.png",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/measurement/measuresurface.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/exportmacrodialog.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/togglebutton.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/connectionsarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/generic.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/editors.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/overrides.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/misc/nodeshortcuteditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/size.default.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/viewportarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/explorerarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/toolbox/toolboxmenu.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/viewport.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/godmode/gizmoconstruction.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/viewport/gizmos/controls/gizmotransform.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qtoolbars.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/animation/animationeditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/tilepreviewdialog.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/toolboxarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/gradientcapture/gradientcapturewindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/fonts/gaeamono%20fixed%20semibold.otf",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/layerpanel/layerpanel.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/measurement/measurehud.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/viewport/gizmos/controls/gizmoaxis.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/editexpressiondialog.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/exampleswindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/popups/commandfinder.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/darkbrushs.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/rivereditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/images/transport_faded.png",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/misc/artifactcontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/graph/graph.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/splineeditor/splineeditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/connection/connectioncontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qlabel.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/graph/noteelement.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/dragtextbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/general.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/notewindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/size.compact.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/textbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/qderived/sliderx/sliderx.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/optionswindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/buttons.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/listbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/inputbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/migrationreport/migrationreportwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/compute.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/annotations/annotationeditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/colors/dark.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/expander.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/grapharea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/projectwizard.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/graph/portelement.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/progressbar.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/modifiers.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/combobox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "eap3.ico",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/subareas/readouts.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/editorcontrols/mixereditor/layerlistitem.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/lightbrushs.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/annotations/annotationbrowser.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qpopupbutton.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/cursors/push.cur",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/images/gaea_text_yellow.png",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/toolbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/generic.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/misc/alertpresenter.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/navigation.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/graph.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/editorcontrols/curveeditor/curveeditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/roadeditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/viewport2darea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/resources/groupicons.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/editmath.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/terminal/terminalcontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/lighttheme.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/qderived/qparamy.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/icons/icongeometry.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/radiobutton.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/variablesarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/feedbackwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/customize.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/licensewindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/about.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/fastonboard.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/memorydot.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qbutton.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/images/transport_bright.png",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/toolbars/nodetoolbar.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/graph/groupelement.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/network.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/annotations/annotationlayer.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "gaea.ico",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/splash.jpg",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/toolbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/godmode/constructioneditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/build.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/build/regionwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/markdown.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/statisticswindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/painter.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/tabs.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/godmode/constructionplacementeditor.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/treeview.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/overlaybuttons.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/share.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/graph/connection.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/editvariabledialog.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/browserwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/artifactexplorerwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/build/batchbuildwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/toolbars/viewporttoolbar.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/progressdialog.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/toolbars/graphtoolbar.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/fonts/gaeamono%20fixed.otf",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/startex.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/buildarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/about.jpg",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/experimental.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/createpresetwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/togglex.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/assetarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/scrolls.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/slidery.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/splashbuild.png",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/filebrowsercontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/build/swarmbuilder.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qselect.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qprogress.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/paths.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/dataview/savable.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/editorcontrols/colorpicker/minimalcolorpicker.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/misc/suncontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/shell/shell.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/menus.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/textboxes/numerictextbox.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/graph/nodeelement.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/areas/propertyarea.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/slider.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "components/graph/dialog/createconnectionwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/editorcontrols/satmaps/satmapfiltercontrol.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/_global.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/syntaxbox/resources.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "app.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/authorize.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/mapviewer/mapviewer.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "components/dialogsystem/qtaskdialogwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/build/regionmanager.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/gradientmetadatadialog.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/editors/splineeditor/splineeditorwindow.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/fonts/mplus1code-regular.ttf",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/cache.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "ui/dialogs/options/node.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qicon.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/arc/darktheme.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "controls/toolbox/toolboxpanel.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "resources/cursors/gaea.cur",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/_bitmaps.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "Gaea.g.resources",
+    "key": "themes/styles/qparam.baml",
+    "value": "System.IO.UnmanagedMemoryStream",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.network",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.nudge-nodes.up",
+    "value": "Move the selected nodes slightly upward.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.open",
+    "value": "Open an existing terrain project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.exit",
+    "value": "Exit Gaea.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.save",
+    "value": "Save changes to the current terrain project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.maximize",
+    "value": "Maximize or restore the Gaea window.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "ui.set-scale",
+    "value": "Change the scale of the Gaea user interface.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell..commandfinder",
+    "value": "Search for and run Gaea commands from one place.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.nudge-nodes",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.align-right",
+    "value": "Align the selected nodes by their right edges.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "engine.rebuild-all",
+    "value": "Force all nodes to rebuild.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.import-torlet",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.paste-nodes",
+    "value": "Paste copied or cut nodes into the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.refresh-all",
+    "value": "Rebuild all nodes in the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.selected",
+    "value": "Bake the selected nodes so their current results can be reused without recalculating them.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.toggle-gizmo",
+    "value": "Show or hide the selected node's viewport gizmo, when available.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.variables",
+    "value": "Show or focus the Variables panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.about",
+    "value": "View Gaea version, license, and application information.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.chokepoint",
+    "value": "Insert a Chokepoint to make downstream connections easier to reorganize.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.graph",
+    "value": "Show or focus the Graph panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.build",
+    "value": "Show or focus the Build panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.unbake-selected",
+    "value": "Remove baking from the selected nodes so they can be recalculated and edited normally.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.align-bottom",
+    "value": "Align the selected nodes by their bottom edges.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.connection-delete",
+    "value": "Delete the selected connection between nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.bookmark",
+    "value": "Bookmark the selected node for quick navigation later.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.repair",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "autosave.revert-to-saved",
+    "value": "Discard unsaved changes and return to the last manually saved version.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "view.toggle-data-view-collapse",
+    "value": "Expand or collapse the Data View.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.layout.remember",
+    "value": "Remember the current workspace layout when Gaea closes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "preview.set-resolution",
+    "value": "Change the resolution used for interactive previews.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.close-window",
+    "value": "Close the current window.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.record-animation",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "viewport.toggle-flat",
+    "value": "Temporarily show color or mask data without a terrain underlay.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.open-last-state-debug",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.persist-data",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.toggle-expansion",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.quick-navigation",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.open-examples",
+    "value": "Browse and open example projects.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.whats-new",
+    "value": "See what's new in this version of Gaea.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.distribute-vertical",
+    "value": "Space the selected nodes evenly from top to bottom.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.new",
+    "value": "Create a new terrain project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.nudge-nodes.left",
+    "value": "Move the selected nodes slightly to the left.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.nudge-nodes.down",
+    "value": "Move the selected nodes slightly downward.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "tools.artifact-explorer",
+    "value": "Open the Artifact Manager to manage Gaea files, Cache folders, and other such data repositories.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "tools.gaea-to-unreal",
+    "value": "Open the Gaea2Unreal integration tools.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.zoom-in",
+    "value": "Zoom in on the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.passive-when-idle",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "engine.clean-memory",
+    "value": "Clean or optimize memory for more efficiency.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.properties",
+    "value": "Show or focus the Properties panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.open-last",
+    "value": "Open the most recently used terrain project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "autosave.reset",
+    "value": "Restart the current Autosave interval timer.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell..options",
+    "value": "Open Gaea settings and preferences.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.terminal",
+    "value": "Show or focus the Terminal panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.snap-to-items",
+    "value": "Make moved graph items align with nearby items.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.statistics",
+    "value": "Show statistics for the current or most recent build.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.nudge-nodes.right",
+    "value": "Move the selected nodes slightly to the right.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "preview.toggle-tile-preview",
+    "value": "Toggle tiled preview mode.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.align-middle-vertical",
+    "value": "Align the selected nodes along a common vertical middle.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "tools.console",
+    "value": "Open the Gaea console.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.license-manager",
+    "value": "Load a new license, or manage existing license.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.lock",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "tools.verbose-logging",
+    "value": "Enable or disable more detailed diagnostic logging.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.viewport",
+    "value": "Show or focus the Viewport panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.distribute-horizontal",
+    "value": "Space the selected nodes evenly from left to right.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.group-or-ungroup",
+    "value": "Group the selected nodes, or remove them from their current group.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.reset-defaults",
+    "value": "Reset the selected node to its default settings.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.convert-selected-connections-to-portals",
+    "value": "Replace the selected visible connections with Portal connections to reduce graph clutter.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "screenshot.save-viewport-as",
+    "value": "Save the viewport screenshot to a chosen file.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.new-tab",
+    "value": "Create a new graph tab to organize part of the terrain graph separately.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.paste-properties",
+    "value": "Apply copied properties to the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.multi-layers",
+    "value": "Combine multiple selected nodes using Layers.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.unbake-all",
+    "value": "Remove baking from all baked nodes in the project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.export",
+    "value": "Build the project outputs using the current Build settings.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.readouts",
+    "value": "Show or focus the Readouts panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.select-all",
+    "value": "Select all items in the current graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.load-cache",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.export-graph",
+    "value": "Export the selected graph for reuse elsewhere.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.export-macro",
+    "value": "Export a macro for reuse in other projects.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.replace",
+    "value": "Replace the selected node while preserving the surrounding graph where possible.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.refresh",
+    "value": "Rebuild the selected node to refresh its result.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.disconnect",
+    "value": "Disconnect the selected node from its graph connections.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.batch",
+    "value": "Run builds using saved build profiles or batch configurations.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.connection-interjectnode",
+    "value": "Insert a node into an existing connection.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.undo",
+    "value": "Undo the most recent change.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.redo",
+    "value": "Redo the most recently undone change.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.copy",
+    "value": "Copy the current selection to the clipboard.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "tools.diagnostics",
+    "value": "Open Gaea diagnostics and troubleshooting tools.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.duplicate",
+    "value": "Create a copy of the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "viewport.set-mask-color",
+    "value": "Choose the color used to display masks in the viewport.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "InputBox.txbName.ToolTip",
+    "value": "Enter the name of the preset",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.zoom-selection",
+    "value": "Zoom the graph to fit the selected nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.gates",
+    "value": "Bake nodes required by Gate nodes in the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.add-modifier-menu",
+    "value": "Open the menu for adding a modifier to the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell..whats-new",
+    "value": "View information about new features and recent changes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.multi-mixer",
+    "value": "Combine multiple selected nodes using Mixer.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.cancel-or-reset",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.add-note",
+    "value": "Add a note to the graph for labels or documentation.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.start-page",
+    "value": "Open the Gaea start page.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.copy-nodes",
+    "value": "Copy the selected nodes to the clipboard.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.toolbox",
+    "value": "Show or focus the Toolbox panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.combine-layers",
+    "value": "Create a Layers setup using the selected nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.navigate-existing-nodes",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "screenshot.save-graph-as",
+    "value": "Save an image of the graph to a chosen file.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.lock-preview-toggle",
+    "value": "Toggle whether the viewport preview is locked to the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.explorer",
+    "value": "Show or focus the Explorer panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.set-resolution",
+    "value": "Choose the resolution used when baking nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.mark-for-save",
+    "value": "Mark the selected node for build output.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "screenshot.open-folder",
+    "value": "Open the folder containing saved screenshots.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.settings",
+    "value": "Open the Build settings for the current project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.multi-combine",
+    "value": "Combine multiple selected nodes using Combine.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.combine-inputs",
+    "value": "Create a Combine setup using the selected nodes as inputs.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.layout.reset",
+    "value": "Reset the workspace layout.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.check-updates",
+    "value": "Check for new version of Gaea.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.shortcuts",
+    "value": "Show a list of shortcuts.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "screenshot.set-supersample",
+    "value": "Set the supersampling level used when capturing screenshots.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.auto-layout",
+    "value": "Automatically arrange nodes to improve graph layout.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.align-top",
+    "value": "Align the selected nodes by their top edges.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.paste",
+    "value": "Paste clipboard contents.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.minimize",
+    "value": "Minimize the Gaea window.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.cycle-render-intent",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "screenshot.save-viewport",
+    "value": "Save a screenshot of the viewport.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "tools.gaea-to-houdini",
+    "value": "Open the Gaea2Houdini integration tools.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "bake.clear-passive-cache",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.show-viewport",
+    "value": "Show the selected node in the viewport.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.zoom-extents",
+    "value": "Zoom the graph to show all nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.zoom-out",
+    "value": "Zoom out of the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.zoom-100",
+    "value": "Reset the graph to its default zoom level.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.refresh-selected-or-all",
+    "value": "Refresh the selected nodes, or all nodes when nothing is selected.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.select-descendants",
+    "value": "Select all nodes downstream of the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "engine.clear-cache",
+    "value": "Clear cache from all nodes. This will require all nodes to be rebuilt. Use when something is wrong or you need to refresh all nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.options",
+    "value": "Change Gaea's Preferences and User Options to customize how Gaea works to your preferences.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.open-folder",
+    "value": "Open the folder containing build output files.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "build.regions",
+    "value": "Open region controls for building or refining selected areas of the terrain separately.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "autosave.open-entry",
+    "value": "Open the selected Autosave entry.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "viewport.toggle-2d",
+    "value": "Switch between the 2D and 3D viewport modes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.save-incremental",
+    "value": "Save a new incremented copy of the current project without overwriting the previous copy.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell..shortcuts",
+    "value": "View and customize keyboard shortcuts.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "autosave.open",
+    "value": "Open an Autosave recovery point.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.create-group",
+    "value": "Create a collapsible group for organizing nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.portal-menu",
+    "value": "Open the Portal menu to create, remove, or connect Portal connections for the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.gaea-button",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell..license-manager",
+    "value": "Open license management and activation options.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.connections",
+    "value": "Show or focus the Connections panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.combine-mixer",
+    "value": "Create a Mixer setup using the selected nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.bypass",
+    "value": "Temporarily pass data around the selected node without deleting it.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell..check-updates",
+    "value": "Check whether a newer version of Gaea is available.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "autosave.set-interval-minutes",
+    "value": "Set how often Gaea creates or reminds you about Autosave points.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.show-metrics",
+    "value": "Show performance metrics on nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.import-macro",
+    "value": "Import a macro into the current project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.import-image",
+    "value": "Import an image for use in the current project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.align-center-horizontal",
+    "value": "Align the selected nodes along a common horizontal center.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.import-graph",
+    "value": "Import a graph into the current project.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.snap-to-grid",
+    "value": "Make moved graph items align to the grid.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.hide-metrics",
+    "value": "Hide performance metrics on nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.toggle-metrics",
+    "value": "Show or hide performance metrics on nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.cut",
+    "value": "Cut the current selection to the clipboard.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.mutate",
+    "value": "Randomize Seed properties on the selected node to create a variation.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.lock-preview",
+    "value": "Lock the viewport preview to this node so upstream edits are shown through this point in the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.save-as",
+    "value": "Save the current terrain project to a new file.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "viewport.show-locked-2d",
+    "value": "Show the locked node preview in 2D.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "viewport.show-2d-map",
+    "value": "Show the current data as a 2D map.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "InputBox.txbDescription.Text",
+    "value": "Name",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.assets",
+    "value": "Show or focus the Assets panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.stack-or-unstack",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "file.new-template",
+    "value": "Create a new terrain project from a template.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.layout.save",
+    "value": "Save the current workspace layout.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.layout.load",
+    "value": "Load a saved workspace layout.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "engine.toggle",
+    "value": "Suspend or resume the Gaea processing engine.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.manual-cancellation-reset",
+    "value": "",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.align-left",
+    "value": "Align the selected nodes by their left edges.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.toggle-save",
+    "value": "Toggle whether the selected node is marked for build output.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.cut-nodes",
+    "value": "Cut the selected nodes to the clipboard.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.delete",
+    "value": "Delete the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.mutate-all",
+    "value": "Randomize Seed properties across all applicable nodes to create a new terrain variation.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.mutate-selected-or-all",
+    "value": "Mutate the selected nodes, or all applicable nodes when nothing is selected.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.toolbox-in-graph",
+    "value": "Show or hide the Toolbox inside the Graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.select-ancestors",
+    "value": "Select all nodes upstream of the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.show-grid",
+    "value": "Show or hide the grid behind the graph.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "shell.commandfinder",
+    "value": "Open the global Command Finder to search for and execute any command.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "graph.connection-insertchokepoint",
+    "value": "Insert a Chokepoint into an existing connection to make complex connections easier to manage.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "help.send-feedback",
+    "value": "Open the feedback tool to send comments or report an issue.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.rename",
+    "value": "Rename the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.search",
+    "value": "Search for nodes.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.ignore-underlay",
+    "value": "Exclude the selected node when Gaea automatically chooses an underlay.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.view2d",
+    "value": "Show or focus the 2D View panel.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "edit.copy-properties",
+    "value": "Copy the properties of the selected node.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "window.layout.save-default",
+    "value": "Save the current workspace layout as the default.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources",
+    "key": "node.toggle-underlay",
+    "value": "Use the selected heightfield as the terrain shown beneath downstream color or mask previews.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.network",
+    "value": "Network Build",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.nudge-nodes.up",
+    "value": "Nudge Nodes Up",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.open",
+    "value": "Open File",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.exit",
+    "value": "Exit",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.save",
+    "value": "Save File",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.maximize",
+    "value": "Maximize Window",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "ui.set-scale",
+    "value": "Set UI Scale",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell..commandfinder",
+    "value": "Command Finder",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.nudge-nodes",
+    "value": "Nudge Nodes",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.align-right",
+    "value": "Align Right",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "engine.rebuild-all",
+    "value": "Rebuild All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.import-torlet",
+    "value": "Import Torlet",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.resolution-512",
+    "value": "512 x 512",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.paste-nodes",
+    "value": "Paste Nodes",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.refresh-all",
+    "value": "Refresh All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.selected",
+    "value": "Bake Selected",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.toggle-gizmo",
+    "value": "Toggle Gizmo",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.variables",
+    "value": "Variables",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.about",
+    "value": "About Gaea",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.chokepoint",
+    "value": "Insert Chokepoint",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.graph",
+    "value": "Graph",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.build",
+    "value": "Build",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.unbake-selected",
+    "value": "Unbake Selected",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.align-bottom",
+    "value": "Align Bottom",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.connection-delete",
+    "value": "Delete connection",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.bookmark",
+    "value": "Bookmark",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.repair",
+    "value": "Repair File",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "autosave.revert-to-saved",
+    "value": "Revert To Saved",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "view.toggle-data-view-collapse",
+    "value": "Toggle Data View Collapse",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.layout.remember",
+    "value": "Remember Layout on Close",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.set-resolution",
+    "value": "Set Preview Resolution",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.close-window",
+    "value": "Close Window",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.record-animation",
+    "value": "Record Animation",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "viewport.toggle-flat",
+    "value": "Toggle Flat View",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.open-last-state-debug",
+    "value": "Open Last Debug State",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.persist-data",
+    "value": "Persist Bake Data",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.toggle-expansion",
+    "value": "Toggle Node Expansion",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.quick-navigation",
+    "value": "Quick Navigation",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.open-examples",
+    "value": "Open Examples",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.whats-new",
+    "value": "What's New",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.distribute-vertical",
+    "value": "Distribute Vertical",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.new",
+    "value": "New File",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.nudge-nodes.left",
+    "value": "Nudge Nodes Left",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.nudge-nodes.down",
+    "value": "Nudge Nodes Down",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "tools.artifact-explorer",
+    "value": "Artifact Explorer",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "tools.gaea-to-unreal",
+    "value": "Gaea2Unreal",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.zoom-in",
+    "value": "Zoom In",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.passive-when-idle",
+    "value": "Passive Baking When Idle",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "engine.clean-memory",
+    "value": "Clean Memory",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.properties",
+    "value": "Properties",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.open-last",
+    "value": "Open Last File",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "autosave.reset",
+    "value": "Reset Autosave",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell..options",
+    "value": "Options",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.terminal",
+    "value": "Terminal",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.snap-to-items",
+    "value": "Snap To Items",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.statistics",
+    "value": "Show Statistics",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.nudge-nodes.right",
+    "value": "Nudge Nodes Right",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.toggle-tile-preview",
+    "value": "Toggle Tile Preview",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.align-middle-vertical",
+    "value": "Align Middle",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "tools.console",
+    "value": "Console",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.license-manager",
+    "value": "License Manager",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.lock",
+    "value": "Lock",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "tools.verbose-logging",
+    "value": "Verbose Logging",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.viewport",
+    "value": "Viewport",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.distribute-horizontal",
+    "value": "Distribute Horizontal",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.group-or-ungroup",
+    "value": "Group / Ungroup",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.reset-defaults",
+    "value": "Reset",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.convert-selected-connections-to-portals",
+    "value": "Convert Selected Connections To Portals",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "screenshot.save-viewport-as",
+    "value": "Save Viewport Screenshot As",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.new-tab",
+    "value": "New Graph Tab",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.paste-properties",
+    "value": "Paste Properties",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.multi-layers",
+    "value": "Multi Layers",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.unbake-all",
+    "value": "Unbake All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.export",
+    "value": "Build Export",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.readouts",
+    "value": "Readouts",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.select-all",
+    "value": "Select All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.load-cache",
+    "value": "Load Bake Cache",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.export-graph",
+    "value": "Export Graph",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.export-macro",
+    "value": "Export Macro",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.replace",
+    "value": "Replace Node",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.refresh",
+    "value": "Refresh",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.disconnect",
+    "value": "Disconnect",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.batch",
+    "value": "Batch Build",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.connection-interjectnode",
+    "value": "Insert node in connection",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.undo",
+    "value": "Undo",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.redo",
+    "value": "Redo",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.copy",
+    "value": "Copy",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "tools.diagnostics",
+    "value": "Diagnostics",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.duplicate",
+    "value": "Duplicate",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "viewport.set-mask-color",
+    "value": "Set Mask Color",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.zoom-selection",
+    "value": "Zoom Selection",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.gates",
+    "value": "Bake Gates",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.add-modifier-menu",
+    "value": "Add Modifier Menu",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell..whats-new",
+    "value": "What's New",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.multi-mixer",
+    "value": "Multi Mixer",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.cancel-or-reset",
+    "value": "Cancel / Reset",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.add-note",
+    "value": "Add Note",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.start-page",
+    "value": "Start Page",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.copy-nodes",
+    "value": "Copy Nodes",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.toolbox",
+    "value": "Toolbox",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.combine-layers",
+    "value": "Combine As Layers",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.navigate-existing-nodes",
+    "value": "Navigate Existing Nodes",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "screenshot.save-graph-as",
+    "value": "Save Graph Screenshot As",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.lock-preview-toggle",
+    "value": "Lock Preview to Node",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.explorer",
+    "value": "Explorer",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.set-resolution",
+    "value": "Set Bake Resolution",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.mark-for-save",
+    "value": "Mark for Export",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "screenshot.open-folder",
+    "value": "Open Screenshots Folder",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.settings",
+    "value": "Build Settings",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.multi-combine",
+    "value": "Multi Combine",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.combine-inputs",
+    "value": "Combine As Inputs",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.layout.reset",
+    "value": "Reset Layout",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.check-updates",
+    "value": "Check For Updates",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.shortcuts",
+    "value": "Shortcuts",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "screenshot.set-supersample",
+    "value": "Set Screenshot Supersample",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.auto-layout",
+    "value": "Auto Layout",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.align-top",
+    "value": "Align Top",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.paste",
+    "value": "Paste",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.minimize",
+    "value": "Minimize Window",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.cycle-render-intent",
+    "value": "Cycle Render Intent",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "screenshot.save-viewport",
+    "value": "Save Viewport Screenshot",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "tools.gaea-to-houdini",
+    "value": "Gaea2Houdini",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "bake.clear-passive-cache",
+    "value": "Clear Passive Cache",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.show-viewport",
+    "value": "Show Node Viewport",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.zoom-extents",
+    "value": "Zoom Extents",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.zoom-out",
+    "value": "Zoom Out",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.zoom-100",
+    "value": "Zoom 100%",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.refresh-selected-or-all",
+    "value": "Refresh Selected / All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.resolution-2048",
+    "value": "2048 x 2048",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.resolution-1024",
+    "value": "1024 x 1024",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.resolution-4096",
+    "value": "4096 x 4096",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "preview.resolution-8192",
+    "value": "8192 x 8192",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.select-descendants",
+    "value": "Select Descendants",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "engine.clear-cache",
+    "value": "Clear Cache",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.options",
+    "value": "Options",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.open-folder",
+    "value": "Open Build Folder",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "build.regions",
+    "value": "Build Regions",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "autosave.open-entry",
+    "value": "Open Autosave Entry",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "viewport.toggle-2d",
+    "value": "Toggle 2D Viewport",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.save-incremental",
+    "value": "Save Incremental",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell..shortcuts",
+    "value": "Shortcuts",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "autosave.open",
+    "value": "Open Autosave",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.create-group",
+    "value": "Create Group",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.portal-menu",
+    "value": "Portals",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.gaea-button",
+    "value": "Gaea",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell..license-manager",
+    "value": "License Manager",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.connections",
+    "value": "Connections",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.combine-mixer",
+    "value": "Combine As Mixer",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.bypass",
+    "value": "Bypass",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "autosave.set-interval-minutes",
+    "value": "Set Autosave Interval",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.show-metrics",
+    "value": "Show Node Metrics",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.import-macro",
+    "value": "Import Macro",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.import-image",
+    "value": "Import Image",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.align-center-horizontal",
+    "value": "Align Center",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.import-graph",
+    "value": "Import Graph",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.snap-to-grid",
+    "value": "Snap To Grid",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.hide-metrics",
+    "value": "Hide Node Metrics",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.toggle-metrics",
+    "value": "Toggle Node Metrics",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.cut",
+    "value": "Cut",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.mutate",
+    "value": "Mutate",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.lock-preview",
+    "value": "Lock Preview to Node",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "Test.Foo1",
+    "value": "Test Stack/Unstack",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.save-as",
+    "value": "Save File As",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "viewport.show-locked-2d",
+    "value": "Show Locked 2D Viewport",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "viewport.show-2d-map",
+    "value": "Show 2D Map",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.assets",
+    "value": "Assets",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.stack-or-unstack",
+    "value": "Stack / Unstack",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "file.new-template",
+    "value": "New from Template",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.layout.save",
+    "value": "Save Layout",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.layout.load",
+    "value": "Load Layout",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "engine.toggle",
+    "value": "Toggle Engine",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.manual-cancellation-reset",
+    "value": "Reset Cancellation Token",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.align-left",
+    "value": "Align Left",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.toggle-save",
+    "value": "Mark for Export",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.cut-nodes",
+    "value": "Cut Nodes",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.delete",
+    "value": "Delete",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.mutate-all",
+    "value": "Mutate All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.mutate-selected-or-all",
+    "value": "Mutate Selected / All",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.toolbox-in-graph",
+    "value": "Toolbox in Graph",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.select-ancestors",
+    "value": "Select Ancestors",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.show-grid",
+    "value": "Show Grid",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "shell.commandfinder",
+    "value": "Command Finder",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "graph.connection-insertchokepoint",
+    "value": "Insert chokepoint in connection",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "help.send-feedback",
+    "value": "Send Feedback",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.rename",
+    "value": "Rename",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.search",
+    "value": "Node Search",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.ignore-underlay",
+    "value": "Ignore Underlay",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.view2d",
+    "value": "2D View",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "edit.copy-properties",
+    "value": "Copy Properties",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "window.layout.save-default",
+    "value": "Save Current as Default",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Commands.resources",
+    "key": "node.toggle-underlay",
+    "value": "Toggle Underlay",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "GraphArea_ConvertGroupToTab_Title",
+    "value": "Convert Group to Tab?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "MemoryCleanup_btnAll",
+    "value": "Clear All Cache",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Compute_OptimalSettingsFailed_Msg",
+    "value": "Optimal settings could not set. Please try again later, or contact Tech Support.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_SaveUnsavedChanges_Msg",
+    "value": "There are unsaved changes in the current terrain. Do you want to save the current terrain before proceeding? ",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_Delete_OtherElements_Msg",
+    "value": "Selected elements contains elements from other graphs. Do you want to continue deleting selected items?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Viewport2D_SaveRestriction_Msg",
+    "value": "Your license is restricted to saving files up to {0} x {1}. Lower your resolution to save this image.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_Synth_ExportColors_ErrorMsg",
+    "value": "Failed to save file.\r\n\r\n{0}",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "App_StartupFailure_Msg",
+    "value": "Gaea failed during startup. Diagnose this issue?\r\n\r\nIf this is the first time you are seeing this, please try starting Gaea again. If this crash happens frequently, please click YES to diagnose this issue.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "License_Deauthorize_Footer",
+    "value": "You can re-activate your license on this computer. Releasing it only frees up an activation slot.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_Gaea1Key_Title",
+    "value": "Gaea 1 key cannot be used.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_RenameNode_RenameVariable_Title",
+    "value": "Rename Variable",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Compute_OptimalSettingsCreated_Title",
+    "value": "Optimal Settings Enforced",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_DeleteOldLicense_Msg",
+    "value": "Existing license was found. To proceed, the old license must be removed.\r\n\r\nProceed?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Compute_RestartGaea_Title",
+    "value": "Restart Gaea",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Viewport2D_SaveRestriction_Title",
+    "value": "Resolution limit for {0} Edition",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Compute_OptimalSettingsCreated_Msg",
+    "value": "An optimal settings profile has been created for Gaea and NVidia devices. You may need to restart Gaea for it to take effect.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "DialogTitle_Error",
+    "value": "Error!",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "License_Deauthorize_Title",
+    "value": "Release License?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Options_SaveSettings_PathIncorrect_Msg",
+    "value": "The following path is incorrect or does not exist:\r\n\r\n{0}",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Settings_CannotReset_Msg",
+    "value": "Settings for this page cannot be reset.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "App_StartupFailure_Title",
+    "value": "Diagnose Gaea Crash?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_CommandUnavailableMacro_Msg",
+    "value": "This command is not available for macro node",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_ExportConflict_PluginNodes_Title",
+    "value": "Potential Export Conflict",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "GraphArea_ConvertGroupToTab_Msg",
+    "value": "Are you sure you want to convert this group to Tab.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Options_PathNestingViolation_Msg",
+    "value": "You cannot place Gaea Projects or User Files under the Gaea Installation Folder.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_BakeGates_MemWarning_Msg",
+    "value": "You need to bake {0} nodes, resulting in approximately {1}.\r\n\r\nYou may not have enough memory. Do you still wish to proceed?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Options_FactoryReset_Title",
+    "value": "Reset Settings to Factory Defaults?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_DropOneFile",
+    "value": "You can only drop one file.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "App_DispatcherUnhandledException_Msg",
+    "value": "A major error occurred. Would you like Gaea to try and continue?\r\n\r\nYou should save your work (preferably as a new file) and restart Gaea to ensure stability.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_SaveUnsavedChanges_Title",
+    "value": "Save terrain?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_ClearCache_ResultNegative",
+    "value": "Unable to optimize memory usage further. Try again later",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "License_RestartGaeaForLicenseServer_Msg",
+    "value": "Restart Gaea for new license server location to take effect.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_ActivationSuccess_Msg",
+    "value": "Thank you for using genuine software!",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_ExportConflict_PluginNodes_Msg",
+    "value": "It seems you have Export nodes prepared to send data to a plugin. Note that marking nodes for Export will NOT send data to plugins.\r\n\r\nDo you still want to mark this node for export?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "B_SaveCachedBuild_Msg",
+    "value": "All nodes marked for export seem to be built. Would you like to try to save the current build directly?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_BakeGates_BakeSuccess",
+    "value": "Baking finished successfully.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_CommandUnavailableMacro_Title",
+    "value": "Command not available",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Region_UnbakeWarning_Msg",
+    "value": "You cannot unbake this node. It requires to be baked for use in Regions.\r\n\r\nTo unbake it, you should switch to Standard preview and then unbake it. You will then need to bake it again before Regions can be used again.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "App_StartupFailure_Repair_Msg",
+    "value": "This file may have some corrupt remnants from an older version. Please go to the File Menu and select Repair to repair this file, save as a new file, then use it.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Network_InvalidWorkers_Msg",
+    "value": "The following Worker addresses are invalid and will be ignored.\r\n\r\n{0}",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_DropValid",
+    "value": "You must drop a valid file.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_ConnectMe_Title",
+    "value": "Could not connect",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Options_SaveSettings_PathIncorrect_Title",
+    "value": "Correct path before proceeding",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_HoudiniCheck_Title",
+    "value": "Incompatible configuration detected!",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_ConnectMe_Msg",
+    "value": "Could not connect automatically. Please connect the port yourself.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "B_SaveCachedBuild_Title",
+    "value": "Save cached build?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_ClearCache_Title",
+    "value": "Are you sure you want to clear all cache?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_ActivationSuccess_Title",
+    "value": "Activation Successful",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Region_DeleteRegion_Msg",
+    "value": "Are you sure you want to remove current region",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "B_SaveCachedBuild_Failed_Msg",
+    "value": "Gaea failed to export cached build. Would you like to proceed with a normal build?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Compute_RestartGaea_Msg",
+    "value": "Restart Gaea for all devices to be loaded.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_BakeGates_MemWarning_Footer",
+    "value": "Alternatively, you can bake a few nodes at a time, starting from the earliest node in the graph, and save memory.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "MemoryCleanup_Text",
+    "value": "Select how you would like to clean up Gaea's memory usage. The current usage can be seen below.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_DeleteConfirm_Title",
+    "value": "Confirm delete",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "GraphArea_MoveTabItemsToGroup_Msg",
+    "value": "Are you sure you want to convert this Tab to group.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_UnbakeCommand_Title",
+    "value": "Unbake Node?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_RenameNode_RenameVariable_Msg",
+    "value": "Would you like to rename the associated variable [{0}] to [{1}]?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "B_SaveCachedBuild_Footer",
+    "value": "Please note, some advanced features such as Prime Folders may not work.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "DialogTitle_SaveColorMap",
+    "value": "Save Color Map to File",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_ServerFailure_Title",
+    "value": "Activation Failed",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_HoudiniCheck_Msg",
+    "value": "Warning! There are one more nodes Marked for Export, however you seem to preparing this file for use with Houdini.\r\n\r\nTo ensure proper data output to Houdini, unmark the nodes for export and create an Export node instead. You may need to repeat it per port.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_ActivationFailed_Title",
+    "value": "License activation failed.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_Gaea1Key_Msg",
+    "value": "You are trying to use a Gaea 1 License key (.qkey) in Gaea 2. You may need to upgrade to Gaea 2 from your Gaea 1 license.\r\n\r\nIf you already have, you will find a user key or .lic which you can use to authorize Gaea 2.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "License_Deauthorize_Msg",
+    "value": "Are you sure you want to deauthorize this installation?\r\n\r\nYour used license slot will be released and Gaea will revert back to the Community Edition.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "MemoryCleanup_btnCompact",
+    "value": "Compact Memory",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "MemoryCleanup_btnViewport",
+    "value": "Clear Viewport Cache",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_BakeGates_MemWarning_Title",
+    "value": "This bake may run out of RAM!",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Options_FactoryReset_Msg",
+    "value": "To reset settings, Gaea will close and Gaea Diagnostics will open. Select Reset Options in the new dialog. Start Gaea again once the settings have been reset.\r\n\r\nWould you like to continue?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_RenameNode_UpdateFilename_Title",
+    "value": "Update Save Definition",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "GraphArea_MoveTabItemsToGroup_Title",
+    "value": "Convert ({0}) Tab to Group?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Region_UnbakeWarning_Title",
+    "value": "Unbaking Critical Node",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_ClearCache_Msg",
+    "value": "This will remove all node previews and require all nodes to be rebuilt.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "B_SaveCachedBuild_Failed_Title",
+    "value": "Try a normal build?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_ServerFailure_Msg",
+    "value": "There was an error activating your license. It appears to be a temporary issue with the license server. Please wait a few moments and try again.\r\n\r\nIf the error persists, please contact tech support and ask for a License Reset. We apologize for the inconvenience.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Graph_RenameNode_UpdateFilename_Msg",
+    "value": "Do you want to update the filename to match the new node name?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Region_DeleteRegion_Title",
+    "value": "Remove region",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "PropertyArea_UnbakeCommand_Msg",
+    "value": "Are you sure you want to unbake this node?\r\n\r\nAny baked child nodes will also be unbaked.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Shell_ClearCache_ResultPositive",
+    "value": "Cache cleared. Approximately {0} freed.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Compute_FailedToGetDevices_Msg",
+    "value": "Failed to get CPU and/or GPU devices. Please update your device drivers.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "MemoryCleanup_Title",
+    "value": "Memory Cleanup",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "App_StartupFailure_Repair_Title",
+    "value": "Corrupt information detected",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Messages.resources",
+    "key": "Authorize_DeleteOldLicense_Title",
+    "value": "Delete existing license",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Release_Title",
+    "value": "Choose how you want to release this floating license",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_BuildExported",
+    "value": "Build exported!",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_BatchBuild_Started",
+    "value": "Batch Build started.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Undo_NodePreviewUnlocked",
+    "value": "Node {0} preview lock removed.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Release_Msg",
+    "value": "If you release the license, you will revert to the Community Edition until the next time you start Gaea or click Refresh License to attempt to reacquire a Floating License slot.\r\n\r\nIf you deauthorize this license, it will revert to the Community Edition until a new license is manually loaded.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Thumbprint_Copied",
+    "value": "Your hardware thumbprint has been copied to the clipboard.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_BatchBuild_Completed",
+    "value": "Batch Build completed.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_BatchBuild_Saved",
+    "value": "Batch Build file saved.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Undo_NodeMarkedForExport",
+    "value": "Node(s) marked for export.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_NodeMarked",
+    "value": "{0} marked for export.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Released_Success",
+    "value": "License released successfully. Gaea will now exit.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_NodeRefreshed",
+    "value": "{0} refreshed.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Release_Failure",
+    "value": "License could not be released. Contact tech support for manual deactivation.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_DidNotRefresh_ExistingBuild",
+    "value": "Did not refresh. An existing build is in progress.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Undo_NodePreviewLocked",
+    "value": "Preview locked to Node {0}.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Release_btnDeauthorize",
+    "value": "Deauthorize License",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_ShowKey_Footer",
+    "value": "Do not share this with anyone except QuadSpinner staff!",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Progress_OpeningFile",
+    "value": "Opening file...",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Progress_LoadingBakedCache",
+    "value": "Loading baked cache...",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Floating_Released_Title",
+    "value": "Floating License releaased",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Release_btnRelease",
+    "value": "Release License",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Undo_NodesMutated",
+    "value": "Node(s) were mutated.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Undo_NodeMutated",
+    "value": "{0} was mutated",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Status_NodeUnmarked",
+    "value": "{0} unmarked for export.",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_ShowKey_Msg",
+    "value": "Your license key is:\r\n\r\n{0}\r\n\r\nCopy to clipboard?",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "Progress_ExportingXofY",
+    "value": "Exporting [{0:00}/{1:00}] - {2}...",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Release_Caption",
+    "value": "Release License",
+    "error": null
+  },
+  {
+    "assembly": "Gaea.dll",
+    "resource": "QuadSpinner.Gaea.Resources.Localization.Statuses.resources",
+    "key": "License_Floating_Released_Msg",
+    "value": "License has been released.",
+    "error": null
+  }
+]

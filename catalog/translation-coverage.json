@@ -1,0 +1,500 @@
+{
+  "version": "3.0.0.3000",
+  "helpSource": "../../../../../../../Program Files/QuadSpinner/Gaea 3/Resources/Documentation/Help.json",
+  "help": {
+    "termCount": 1331,
+    "descriptionCount": 2253,
+    "unresolvedCount": 47,
+    "unresolved": [
+      [
+        "AB",
+        "AB"
+      ],
+      [
+        "ACES2065_1",
+        "ACES2065_1"
+      ],
+      [
+        "ACEScg",
+        "ACEScg"
+      ],
+      [
+        "C5X5B",
+        "C5X5B"
+      ],
+      [
+        "C5X5W",
+        "C5X5W"
+      ],
+      [
+        "C6X6B",
+        "C6X6B"
+      ],
+      [
+        "C6X6W",
+        "C6X6W"
+      ],
+      [
+        "C7X7B",
+        "C7X7B"
+      ],
+      [
+        "C7X7W",
+        "C7X7W"
+      ],
+      [
+        "CLUT",
+        "CLUT"
+      ],
+      [
+        "CSV",
+        "CSV"
+      ],
+      [
+        "DAE",
+        "DAE"
+      ],
+      [
+        "EXR",
+        "EXR"
+      ],
+      [
+        "FBX",
+        "FBX"
+      ],
+      [
+        "FloatRaw",
+        "FloatRaw"
+      ],
+      [
+        "FloatRaw32",
+        "FloatRaw32"
+      ],
+      [
+        "GLB",
+        "GLB"
+      ],
+      [
+        "GaeaRaw",
+        "GaeaRaw"
+      ],
+      [
+        "H6X6A",
+        "H6X6A"
+      ],
+      [
+        "H6X6O",
+        "H6X6O"
+      ],
+      [
+        "H8X8A",
+        "H8X8A"
+      ],
+      [
+        "H8X8O",
+        "H8X8O"
+      ],
+      [
+        "HalfRaw",
+        "HalfRaw"
+      ],
+      [
+        "HalfRaw16",
+        "HalfRaw16"
+      ],
+      [
+        "JPEG",
+        "JPEG"
+      ],
+      [
+        "LOD1",
+        "LOD1"
+      ],
+      [
+        "LOD2",
+        "LOD2"
+      ],
+      [
+        "LOD3",
+        "LOD3"
+      ],
+      [
+        "LOD4",
+        "LOD4"
+      ],
+      [
+        "LOD5",
+        "LOD5"
+      ],
+      [
+        "LOD6",
+        "LOD6"
+      ],
+      [
+        "O2X2",
+        "O2X2"
+      ],
+      [
+        "O3X3",
+        "O3X3"
+      ],
+      [
+        "O4X4",
+        "O4X4"
+      ],
+      [
+        "O8X8",
+        "O8X8"
+      ],
+      [
+        "OBJ",
+        "OBJ"
+      ],
+      [
+        "PNG16",
+        "PNG16"
+      ],
+      [
+        "PNG64",
+        "PNG64"
+      ],
+      [
+        "PNG8",
+        "PNG8"
+      ],
+      [
+        "SW",
+        "SW"
+      ],
+      [
+        "TIFF16",
+        "TIFF16"
+      ],
+      [
+        "TIFF32",
+        "TIFF32"
+      ],
+      [
+        "TIFF8",
+        "TIFF8"
+      ],
+      [
+        "UshortRaw",
+        "UshortRaw"
+      ],
+      [
+        "UshortRaw16",
+        "UshortRaw16"
+      ],
+      [
+        "X8",
+        "X8"
+      ],
+      [
+        "XYZ",
+        "XYZ"
+      ]
+    ]
+  },
+  "ui": {
+    "sourceCount": 4700,
+    "unresolvedCount": 0
+  },
+  "documents": [
+    "Construction.zh-CN.md",
+    "PathEditor.zh-CN.md",
+    "VectorEditor.zh-CN.md",
+    "guide.zh-CN.html",
+    "whatsnew.zh-CN.md"
+  ],
+  "generatedAt": "2026-12-20T07:39:18.835Z",
+  "machineTranslation": "Google Translate endpoint with existing Gaea 2 Chinese terminology reused first",
+  "reservedEnglishCount": 47,
+  "ordinaryEnglishUnresolvedCount": 0,
+  "allowedReservedEnglish": [
+    "AB",
+    "ACES2065_1",
+    "ACEScg",
+    "C5X5B",
+    "C5X5W",
+    "C6X6B",
+    "C6X6W",
+    "C7X7B",
+    "C7X7W",
+    "CLUT",
+    "CSV",
+    "DAE",
+    "EXR",
+    "FBX",
+    "FloatRaw",
+    "FloatRaw32",
+    "GLB",
+    "GaeaRaw",
+    "H6X6A",
+    "H6X6O",
+    "H8X8A",
+    "H8X8O",
+    "HalfRaw",
+    "HalfRaw16",
+    "JPEG",
+    "LOD1",
+    "LOD2",
+    "LOD3",
+    "LOD4",
+    "LOD5",
+    "LOD6",
+    "O2X2",
+    "O3X3",
+    "O4X4",
+    "O8X8",
+    "OBJ",
+    "PNG16",
+    "PNG64",
+    "PNG8",
+    "SW",
+    "TIFF16",
+    "TIFF32",
+    "TIFF8",
+    "UshortRaw",
+    "UshortRaw16",
+    "X8",
+    "XYZ"
+  ],
+  "unresolved": [
+    {
+      "source": "AB",
+      "target": "AB",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "ACES2065_1",
+      "target": "ACES2065_1",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "ACEScg",
+      "target": "ACEScg",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "C5X5B",
+      "target": "C5X5B",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "C5X5W",
+      "target": "C5X5W",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "C6X6B",
+      "target": "C6X6B",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "C6X6W",
+      "target": "C6X6W",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "C7X7B",
+      "target": "C7X7B",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "C7X7W",
+      "target": "C7X7W",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "CLUT",
+      "target": "CLUT",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "CSV",
+      "target": "CSV",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "DAE",
+      "target": "DAE",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "EXR",
+      "target": "EXR",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "FBX",
+      "target": "FBX",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "FloatRaw",
+      "target": "FloatRaw",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "FloatRaw32",
+      "target": "FloatRaw32",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "GLB",
+      "target": "GLB",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "GaeaRaw",
+      "target": "GaeaRaw",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "H6X6A",
+      "target": "H6X6A",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "H6X6O",
+      "target": "H6X6O",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "H8X8A",
+      "target": "H8X8A",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "H8X8O",
+      "target": "H8X8O",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "HalfRaw",
+      "target": "HalfRaw",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "HalfRaw16",
+      "target": "HalfRaw16",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "JPEG",
+      "target": "JPEG",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "LOD1",
+      "target": "LOD1",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "LOD2",
+      "target": "LOD2",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "LOD3",
+      "target": "LOD3",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "LOD4",
+      "target": "LOD4",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "LOD5",
+      "target": "LOD5",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "LOD6",
+      "target": "LOD6",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "O2X2",
+      "target": "O2X2",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "O3X3",
+      "target": "O3X3",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "O4X4",
+      "target": "O4X4",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "O8X8",
+      "target": "O8X8",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "OBJ",
+      "target": "OBJ",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "PNG16",
+      "target": "PNG16",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "PNG64",
+      "target": "PNG64",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "PNG8",
+      "target": "PNG8",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "SW",
+      "target": "SW",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "TIFF16",
+      "target": "TIFF16",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "TIFF32",
+      "target": "TIFF32",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "TIFF8",
+      "target": "TIFF8",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "UshortRaw",
+      "target": "UshortRaw",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "UshortRaw16",
+      "target": "UshortRaw16",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "X8",
+      "target": "X8",
+      "reason": "technical-identifier"
+    },
+    {
+      "source": "XYZ",
+      "target": "XYZ",
+      "reason": "technical-identifier"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Local build output and caches
+**/bin/
+**/obj/
+artifacts/
+.tmp-*/
+.tmp-*
+
+# Original working directories and historical material kept outside the
+# publishable repository layout.
+gaea3-localization/
+official-localization-2.3.1/
+remediation/
+!src/remediation/
+!src/remediation/**
+Data/
+历史归档/
+交付包/
+ui-test-receipts/
+
+# Release ZIPs are uploaded as GitHub Release assets.
+release/*.zip
+
+# Local tooling and editor files
+.gh-config/
+.vs/
+.idea/
+*.user
+*.suo

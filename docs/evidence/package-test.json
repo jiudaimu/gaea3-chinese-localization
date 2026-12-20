@@ -1,0 +1,17 @@
+﻿{
+    "zip":  "8995BC435B20331FFDD5F0383394EB427A13E63C0251218BEED873A85983DB08",
+    "packageVersion":  "1.1.5",
+    "gaeaVersion":  "3.0.0.3000",
+    "packageName":  "Gaea-3.0.0.3000-简体中文维护包-v1.1.5",
+    "checkedAt":  "2026-12-20T21:09:43.5054559+08:00",
+    "originalGuide":  "F542E47C0689C2B3DD1ABC3F647ADCB1E7EA986D900A5F031CC22DADFA87E5FD",
+    "passed":  [
+                   "archive-privacy",
+                   "install",
+                   "check",
+                   "launcher",
+                   "reject-modified-ui",
+                   "repair",
+                   "english-restore"
+               ]
+}

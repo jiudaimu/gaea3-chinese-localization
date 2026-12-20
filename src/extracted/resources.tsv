@@ -1,0 +1,661 @@
+Gaea.dll`tGaea.g.resources`tthemes/styles/toolbar.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.load-cache`tLoad Bake Cache
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.export-graph`tExport Graph
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.export-macro`tExport Macro
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.replace`tReplace Node
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.refresh`tRefresh
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.disconnect`tDisconnect
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.batch`tBatch Build
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.select-all`tSelect All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.connection-interjectnode`tInsert node in connection
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.redo`tRedo
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.copy`tCopy
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`ttools.diagnostics`tDiagnostics
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.duplicate`tDuplicate
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tviewport.set-mask-color`tSet Mask Color
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.zoom-selection`tZoom Selection
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.gates`tBake Gates
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.undo`tUndo
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.readouts`tReadouts
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.export`tBuild Export
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.unbake-all`tUnbake All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.statistics`tShow Statistics
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.nudge-nodes.right`tNudge Nodes Right
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.toggle-tile-preview`tToggle Tile Preview
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.align-middle-vertical`tAlign Middle
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`ttools.console`tConsole
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.license-manager`tLicense Manager
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.lock`tLock
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`ttools.verbose-logging`tVerbose Logging
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.viewport`tViewport
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.distribute-horizontal`tDistribute Horizontal
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.group-or-ungroup`tGroup / Ungroup
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.reset-defaults`tReset
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.convert-selected-connections-to-portals`tConvert Selected Connections To Portals
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tscreenshot.save-viewport-as`tSave Viewport Screenshot As
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.new-tab`tNew Graph Tab
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.paste-properties`tPaste Properties
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.multi-layers`tMulti Layers
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.add-modifier-menu`tAdd Modifier Menu
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.snap-to-items`tSnap To Items
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell..whats-new`tWhat's New
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.cancel-or-reset`tCancel / Reset
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.paste`tPaste
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.minimize`tMinimize Window
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.cycle-render-intent`tCycle Render Intent
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tscreenshot.save-viewport`tSave Viewport Screenshot
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`ttools.gaea-to-houdini`tGaea2Houdini
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.clear-passive-cache`tClear Passive Cache
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.show-viewport`tShow Node Viewport
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.align-top`tAlign Top
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.zoom-extents`tZoom Extents
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.zoom-100`tZoom 100%
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.refresh-selected-or-all`tRefresh Selected / All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.resolution-2048`t2048 x 2048
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.resolution-1024`t1024 x 1024
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.resolution-4096`t4096 x 4096
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.resolution-8192`t8192 x 8192
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.select-descendants`tSelect Descendants
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.zoom-out`tZoom Out
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.auto-layout`tAuto Layout
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tscreenshot.set-supersample`tSet Screenshot Supersample
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.shortcuts`tShortcuts
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.add-note`tAdd Note
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.start-page`tStart Page
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.copy-nodes`tCopy Nodes
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.toolbox`tToolbox
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.combine-layers`tCombine As Layers
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.navigate-existing-nodes`tNavigate Existing Nodes
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tscreenshot.save-graph-as`tSave Graph Screenshot As
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.lock-preview-toggle`tLock Preview to Node
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.explorer`tExplorer
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.set-resolution`tSet Bake Resolution
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.mark-for-save`tMark for Export
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tscreenshot.open-folder`tOpen Screenshots Folder
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.settings`tBuild Settings
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.multi-combine`tMulti Combine
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.combine-inputs`tCombine As Inputs
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.layout.reset`tReset Layout
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.check-updates`tCheck For Updates
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.multi-mixer`tMulti Mixer
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.terminal`tTerminal
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell..options`tOptions
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tautosave.reset`tReset Autosave
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.rename`tRename the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.search`tSearch for nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.ignore-underlay`tExclude the selected node when Gaea automatically chooses an underlay.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.view2d`tShow or focus the 2D View panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.copy-properties`tCopy the properties of the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.layout.save-default`tSave the current workspace layout as the default.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.toggle-underlay`tUse the selected heightfield as the terrain shown beneath downstream color or mask previews.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`thelp.send-feedback`tOpen the feedback tool to send comments or report an issue.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.network`tNetwork Build
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.open`tOpen File
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.exit`tExit
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.save`tSave File
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.maximize`tMaximize Window
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tui.set-scale`tSet UI Scale
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell..commandfinder`tCommand Finder
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.nudge-nodes`tNudge Nodes
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.nudge-nodes.up`tNudge Nodes Up
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.connection-insertchokepoint`tInsert a Chokepoint into an existing connection to make complex connections easier to manage.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.commandfinder`tOpen the global Command Finder to search for and execute any command.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.show-grid`tShow or hide the grid behind the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tviewport.show-2d-map`tShow the current data as a 2D map.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tInputBox.txbDescription.Text`tName
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.assets`tShow or focus the Assets panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.stack-or-unstack`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.new-template`tCreate a new terrain project from a template.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.layout.save`tSave the current workspace layout.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.layout.load`tLoad a saved workspace layout.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tengine.toggle`tSuspend or resume the Gaea processing engine.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.manual-cancellation-reset`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.align-left`tAlign the selected nodes by their left edges.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.toggle-save`tToggle whether the selected node is marked for build output.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.cut-nodes`tCut the selected nodes to the clipboard.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.delete`tDelete the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.mutate-all`tRandomize Seed properties across all applicable nodes to create a new terrain variation.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.mutate-selected-or-all`tMutate the selected nodes, or all applicable nodes when nothing is selected.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.toolbox-in-graph`tShow or hide the Toolbox inside the Graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.select-ancestors`tSelect all nodes upstream of the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.align-right`tAlign Right
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tengine.rebuild-all`tRebuild All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.import-torlet`tImport Torlet
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.resolution-512`t512 x 512
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.open-last-state-debug`tOpen Last Debug State
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.persist-data`tPersist Bake Data
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.toggle-expansion`tToggle Node Expansion
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.quick-navigation`tQuick Navigation
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.open-examples`tOpen Examples
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.whats-new`tWhat's New
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.distribute-vertical`tDistribute Vertical
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.new`tNew File
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.nudge-nodes.left`tNudge Nodes Left
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.nudge-nodes.down`tNudge Nodes Down
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`ttools.artifact-explorer`tArtifact Explorer
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`ttools.gaea-to-unreal`tGaea2Unreal
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.zoom-in`tZoom In
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.passive-when-idle`tPassive Baking When Idle
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tengine.clean-memory`tClean Memory
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.properties`tProperties
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.open-last`tOpen Last File
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tviewport.toggle-flat`tToggle Flat View
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tengine.clear-cache`tClear Cache
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.record-animation`tRecord Animation
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tpreview.set-resolution`tSet Preview Resolution
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.paste-nodes`tPaste Nodes
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.refresh-all`tRefresh All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.selected`tBake Selected
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.toggle-gizmo`tToggle Gizmo
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.variables`tVariables
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.about`tAbout Gaea
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.chokepoint`tInsert Chokepoint
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.graph`tGraph
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.build`tBuild
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbake.unbake-selected`tUnbake Selected
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.align-bottom`tAlign Bottom
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.connection-delete`tDelete connection
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.bookmark`tBookmark
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.repair`tRepair File
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tautosave.revert-to-saved`tRevert To Saved
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tview.toggle-data-view-collapse`tToggle Data View Collapse
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.layout.remember`tRemember Layout on Close
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.close-window`tClose Window
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.options`tOptions
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.open-folder`tOpen Build Folder
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tbuild.regions`tBuild Regions
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tCompute_RestartGaea_Msg`tRestart Gaea for all devices to be loaded.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_BakeGates_MemWarning_Footer`tAlternatively, you can bake a few nodes at a time, starting from the earliest node in the graph, and save memory.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tMemoryCleanup_Text`tSelect how you would like to clean up Gaea's memory usage. The current usage can be seen below.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_DeleteConfirm_Title`tConfirm delete
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraphArea_MoveTabItemsToGroup_Msg`tAre you sure you want to convert this Tab to group.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_UnbakeCommand_Title`tUnbake Node?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_RenameNode_RenameVariable_Msg`tWould you like to rename the associated variable [{0}] to [{1}]?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tB_SaveCachedBuild_Failed_Msg`tGaea failed to export cached build. Would you like to proceed with a normal build?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tB_SaveCachedBuild_Footer`tPlease note, some advanced features such as Prime Folders may not work.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_ServerFailure_Title`tActivation Failed
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_HoudiniCheck_Msg`tWarning! There are one more nodes Marked for Export, however you seem to preparing this file for use with Houdini.\r\n\r\nTo ensure proper data output to Houdini, unmark the nodes for export and create an Export node instead. You may need to repeat it per port.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_ActivationFailed_Title`tLicense activation failed.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_Gaea1Key_Msg`tYou are trying to use a Gaea 1 License key (.qkey) in Gaea 2. You may need to upgrade to Gaea 2 from your Gaea 1 license.\r\n\r\nIf you already have, you will find a user key or .lic which you can use to authorize Gaea 2.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tLicense_Deauthorize_Msg`tAre you sure you want to deauthorize this installation?\r\n\r\nYour used license slot will be released and Gaea will revert back to the Community Edition.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tMemoryCleanup_btnCompact`tCompact Memory
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tMemoryCleanup_btnViewport`tClear Viewport Cache
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tDialogTitle_SaveColorMap`tSave Color Map to File
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tRegion_DeleteRegion_Msg`tAre you sure you want to remove current region
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_ActivationSuccess_Title`tActivation Successful
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_ClearCache_Title`tAre you sure you want to clear all cache?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_SaveUnsavedChanges_Title`tSave terrain?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_ClearCache_ResultNegative`tUnable to optimize memory usage further. Try again later
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tLicense_RestartGaeaForLicenseServer_Msg`tRestart Gaea for new license server location to take effect.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_ActivationSuccess_Msg`tThank you for using genuine software!
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_ExportConflict_PluginNodes_Msg`tIt seems you have Export nodes prepared to send data to a plugin. Note that marking nodes for Export will NOT send data to plugins.\r\n\r\nDo you still want to mark this node for export?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tB_SaveCachedBuild_Msg`tAll nodes marked for export seem to be built. Would you like to try to save the current build directly?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_BakeGates_BakeSuccess`tBaking finished successfully.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_CommandUnavailableMacro_Title`tCommand not available
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tRegion_UnbakeWarning_Msg`tYou cannot unbake this node. It requires to be baked for use in Regions.\r\n\r\nTo unbake it, you should switch to Standard preview and then unbake it. You will then need to bake it again before Regions can be used again.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tApp_StartupFailure_Repair_Msg`tThis file may have some corrupt remnants from an older version. Please go to the File Menu and select Repair to repair this file, save as a new file, then use it.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tNetwork_InvalidWorkers_Msg`tThe following Worker addresses are invalid and will be ignored.\r\n\r\n{0}
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_DropValid`tYou must drop a valid file.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_ConnectMe_Title`tCould not connect
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tOptions_SaveSettings_PathIncorrect_Title`tCorrect path before proceeding
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_HoudiniCheck_Title`tIncompatible configuration detected!
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_ConnectMe_Msg`tCould not connect automatically. Please connect the port yourself.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tB_SaveCachedBuild_Title`tSave cached build?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_BakeGates_MemWarning_Title`tThis bake may run out of RAM!
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tOptions_FactoryReset_Msg`tTo reset settings, Gaea will close and Gaea Diagnostics will open. Select Reset Options in the new dialog. Start Gaea again once the settings have been reset.\r\n\r\nWould you like to continue?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_RenameNode_UpdateFilename_Title`tUpdate Save Definition
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraphArea_MoveTabItemsToGroup_Title`tConvert ({0}) Tab to Group?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_NodeMarked`t{0} marked for export.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Released_Success`tLicense released successfully. Gaea will now exit.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_NodeRefreshed`t{0} refreshed.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Release_Failure`tLicense could not be released. Contact tech support for manual deactivation.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_DidNotRefresh_ExistingBuild`tDid not refresh. An existing build is in progress.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tUndo_NodePreviewLocked`tPreview locked to Node {0}.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Release_btnDeauthorize`tDeauthorize License
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_ShowKey_Footer`tDo not share this with anyone except QuadSpinner staff!
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tProgress_OpeningFile`tOpening file...
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tProgress_LoadingBakedCache`tLoading baked cache...
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Floating_Released_Title`tFloating License releaased
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Release_btnRelease`tRelease License
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tUndo_NodesMutated`tNode(s) were mutated.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tUndo_NodeMutated`t{0} was mutated
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_NodeUnmarked`t{0} unmarked for export.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_ShowKey_Msg`tYour license key is:\r\n\r\n{0}\r\n\r\nCopy to clipboard?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tProgress_ExportingXofY`tExporting [{0:00}/{1:00}] - {2}...
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tUndo_NodeMarkedForExport`tNode(s) marked for export.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tApp_DispatcherUnhandledException_Msg`tA major error occurred. Would you like Gaea to try and continue?\r\n\r\nYou should save your work (preferably as a new file) and restart Gaea to ensure stability.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_BatchBuild_Saved`tBatch Build file saved.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Thumbprint_Copied`tYour hardware thumbprint has been copied to the clipboard.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tRegion_UnbakeWarning_Title`tUnbaking Critical Node
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_ClearCache_Msg`tThis will remove all node previews and require all nodes to be rebuilt.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tB_SaveCachedBuild_Failed_Title`tTry a normal build?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_ServerFailure_Msg`tThere was an error activating your license. It appears to be a temporary issue with the license server. Please wait a few moments and try again.\r\n\r\nIf the error persists, please contact tech support and ask for a License Reset. We apologize for the inconvenience.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_RenameNode_UpdateFilename_Msg`tDo you want to update the filename to match the new node name?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tRegion_DeleteRegion_Title`tRemove region
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_UnbakeCommand_Msg`tAre you sure you want to unbake this node?\r\n\r\nAny baked child nodes will also be unbaked.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_ClearCache_ResultPositive`tCache cleared. Approximately {0} freed.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tCompute_FailedToGetDevices_Msg`tFailed to get CPU and/or GPU devices. Please update your device drivers.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tMemoryCleanup_Title`tMemory Cleanup
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tApp_StartupFailure_Repair_Title`tCorrupt information detected
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_DeleteOldLicense_Title`tDelete existing license
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Release_Title`tChoose how you want to release this floating license
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_BuildExported`tBuild exported!
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_BatchBuild_Started`tBatch Build started.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tUndo_NodePreviewUnlocked`tNode {0} preview lock removed.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Release_Msg`tIf you release the license, you will revert to the Community Edition until the next time you start Gaea or click Refresh License to attempt to reacquire a Floating License slot.\r\n\r\nIf you deauthorize this license, it will revert to the Community Edition until a new license is manually loaded.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tStatus_BatchBuild_Completed`tBatch Build completed.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tviewport.show-locked-2d`tShow the locked node preview in 2D.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_DropOneFile`tYou can only drop one file.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_BakeGates_MemWarning_Msg`tYou need to bake {0} nodes, resulting in approximately {1}.\r\n\r\nYou may not have enough memory. Do you still wish to proceed?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.cut`tCut
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.mutate`tMutate
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.lock-preview`tLock Preview to Node
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tTest.Foo1`tTest Stack/Unstack
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.save-as`tSave File As
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tviewport.show-locked-2d`tShow Locked 2D Viewport
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tviewport.show-2d-map`tShow 2D Map
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.toggle-metrics`tToggle Node Metrics
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.assets`tAssets
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.new-template`tNew from Template
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.layout.save`tSave Layout
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.layout.load`tLoad Layout
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tengine.toggle`tToggle Engine
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.manual-cancellation-reset`tReset Cancellation Token
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.align-left`tAlign Left
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.toggle-save`tMark for Export
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.stack-or-unstack`tStack / Unstack
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.hide-metrics`tHide Node Metrics
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.snap-to-grid`tSnap To Grid
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.import-graph`tImport Graph
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tautosave.open-entry`tOpen Autosave Entry
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tviewport.toggle-2d`tToggle 2D Viewport
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.save-incremental`tSave Incremental
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell..shortcuts`tShortcuts
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tautosave.open`tOpen Autosave
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.create-group`tCreate Group
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.portal-menu`tPortals
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.gaea-button`tGaea
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell..license-manager`tLicense Manager
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.connections`tConnections
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.combine-mixer`tCombine As Mixer
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.bypass`tBypass
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tautosave.set-interval-minutes`tSet Autosave Interval
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.show-metrics`tShow Node Metrics
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.import-macro`tImport Macro
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tfile.import-image`tImport Image
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.align-center-horizontal`tAlign Center
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.cut-nodes`tCut Nodes
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.delete`tDelete
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.mutate-all`tMutate All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.mutate-selected-or-all`tMutate Selected / All
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tLicense_Deauthorize_Footer`tYou can re-activate your license on this computer. Releasing it only frees up an activation slot.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_Gaea1Key_Title`tGaea 1 key cannot be used.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_RenameNode_RenameVariable_Title`tRename Variable
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tCompute_OptimalSettingsCreated_Title`tOptimal Settings Enforced
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tAuthorize_DeleteOldLicense_Msg`tExisting license was found. To proceed, the old license must be removed.\r\n\r\nProceed?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tCompute_RestartGaea_Title`tRestart Gaea
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tViewport2D_SaveRestriction_Title`tResolution limit for {0} Edition
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tCompute_OptimalSettingsCreated_Msg`tAn optimal settings profile has been created for Gaea and NVidia devices. You may need to restart Gaea for it to take effect.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tDialogTitle_Error`tError!
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tLicense_Deauthorize_Title`tRelease License?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tOptions_SaveSettings_PathIncorrect_Msg`tThe following path is incorrect or does not exist:\r\n\r\n{0}
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tSettings_CannotReset_Msg`tSettings for this page cannot be reset.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tApp_StartupFailure_Title`tDiagnose Gaea Crash?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_CommandUnavailableMacro_Msg`tThis command is not available for macro node
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_ExportConflict_PluginNodes_Title`tPotential Export Conflict
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraphArea_ConvertGroupToTab_Msg`tAre you sure you want to convert this group to Tab.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tOptions_PathNestingViolation_Msg`tYou cannot place Gaea Projects or User Files under the Gaea Installation Folder.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tApp_StartupFailure_Msg`tGaea failed during startup. Diagnose this issue?\r\n\r\nIf this is the first time you are seeing this, please try starting Gaea again. If this crash happens frequently, please click YES to diagnose this issue.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tOptions_FactoryReset_Title`tReset Settings to Factory Defaults?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tPropertyArea_Synth_ExportColors_ErrorMsg`tFailed to save file.\r\n\r\n{0}
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraph_Delete_OtherElements_Msg`tSelected elements contains elements from other graphs. Do you want to continue deleting selected items?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.toolbox-in-graph`tToolbox in Graph
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.select-ancestors`tSelect Ancestors
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.show-grid`tShow Grid
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tshell.commandfinder`tCommand Finder
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tgraph.connection-insertchokepoint`tInsert chokepoint in connection
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`thelp.send-feedback`tSend Feedback
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.rename`tRename
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.search`tNode Search
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.ignore-underlay`tIgnore Underlay
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.view2d`t2D View
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tedit.copy-properties`tCopy Properties
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`twindow.layout.save-default`tSave Current as Default
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Commands.resources`tnode.toggle-underlay`tToggle Underlay
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tGraphArea_ConvertGroupToTab_Title`tConvert Group to Tab?
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tMemoryCleanup_btnAll`tClear All Cache
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tCompute_OptimalSettingsFailed_Msg`tOptimal settings could not set. Please try again later, or contact Tech Support.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tShell_SaveUnsavedChanges_Msg`tThere are unsaved changes in the current terrain. Do you want to save the current terrain before proceeding? 
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Messages.resources`tViewport2D_SaveRestriction_Msg`tYour license is restricted to saving files up to {0} x {1}. Lower your resolution to save this image.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Release_Caption`tRelease License
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.save-as`tSave the current terrain project to a new file.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.mutate`tRandomize Seed properties on the selected node to create a variation.
+Gaea.dll`tGaea.g.resources`tgaea.ico`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/splash.jpg`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/toolbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/godmode/constructioneditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/build.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/build/regionwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/markdown.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/annotations/annotationlayer.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/statisticswindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/tabs.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/godmode/constructionplacementeditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/treeview.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/overlaybuttons.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/share.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/graph/connection.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/editvariabledialog.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/painter.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/network.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/graph/groupelement.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/toolbars/nodetoolbar.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/viewport2darea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/resources/groupicons.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/editmath.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/terminal/terminalcontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/lighttheme.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/qderived/qparamy.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/icons/icongeometry.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/radiobutton.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/variablesarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/feedbackwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/customize.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/licensewindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/about.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/fastonboard.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/memorydot.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qbutton.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/images/transport_bright.png`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/browserwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/roadeditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/artifactexplorerwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/toolbars/viewporttoolbar.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/shell/shell.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/menus.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/textboxes/numerictextbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/graph/nodeelement.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/propertyarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/slider.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcomponents/graph/dialog/createconnectionwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/misc/suncontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/editorcontrols/satmaps/satmapfiltercontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/syntaxbox/resources.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tapp.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/authorize.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/mapviewer/mapviewer.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcomponents/dialogsystem/qtaskdialogwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/build/regionmanager.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/gradientmetadatadialog.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/_global.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/editorcontrols/colorpicker/minimalcolorpicker.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/dataview/savable.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/paths.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/progressdialog.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/toolbars/graphtoolbar.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/fonts/gaeamono%20fixed.otf`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/startex.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/buildarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/about.jpg`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/experimental.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/createpresetwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/togglex.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/assetarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/scrolls.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/slidery.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/splashbuild.png`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/filebrowsercontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/build/swarmbuilder.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qselect.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qprogress.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/build/batchbuildwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/editorcontrols/curveeditor/curveeditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/graph.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/navigation.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/explorerarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/toolbox/toolboxmenu.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/viewport.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/godmode/gizmoconstruction.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/viewport/gizmos/controls/gizmotransform.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qtoolbars.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/animation/animationeditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/viewportarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/tilepreviewdialog.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/gradientcapture/gradientcapturewindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/fonts/gaeamono%20fixed%20semibold.otf`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/layerpanel/layerpanel.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/measurement/measurehud.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/viewport/gizmos/controls/gizmoaxis.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/editexpressiondialog.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/exampleswindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/toolboxarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/size.default.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/misc/nodeshortcuteditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/overrides.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/copynodewindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/misc/regioncontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/images/gaea_logo_white@2x.png`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qdial.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/editorcontrols/stacklayers.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/terminalarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/turntablewindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/editorcontrols/mixereditor/layereditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/subareas/savablesarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/windows/plain.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/images/splash@2x.png`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/measurement/measuresurface.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/exportmacrodialog.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/togglebutton.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/connectionsarea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/generic.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/editors.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/popups/commandfinder.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/darkbrushs.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/rivereditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/images/transport_faded.png`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/grapharea.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/projectwizard.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/graph/portelement.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/progressbar.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/modifiers.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/combobox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`teap3.ico`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/areas/subareas/readouts.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/editorcontrols/mixereditor/layerlistitem.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/lightbrushs.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/annotations/annotationbrowser.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qpopupbutton.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/cursors/push.cur`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/images/gaea_text_yellow.png`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/toolbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/generic.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/misc/alertpresenter.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/expander.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/splineeditor/splineeditorwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/colors/dark.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/compute.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/misc/artifactcontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/graph/graph.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/editors/splineeditor/splineeditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/connection/connectioncontrol.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qlabel.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/graph/noteelement.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/dragtextbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/general.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/notewindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/size.compact.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/textbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/qderived/sliderx/sliderx.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/optionswindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/buttons.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/listbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/inputbox.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/migrationreport/migrationreportwindow.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/annotations/annotationeditor.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/fonts/mplus1code-regular.ttf`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/cache.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tui/dialogs/options/node.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.copy-nodes`tCopy the selected nodes to the clipboard.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.toolbox`tShow or focus the Toolbox panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.combine-layers`tCreate a Layers setup using the selected nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.navigate-existing-nodes`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tscreenshot.save-graph-as`tSave an image of the graph to a chosen file.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.lock-preview-toggle`tToggle whether the viewport preview is locked to the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.explorer`tShow or focus the Explorer panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.start-page`tOpen the Gaea start page.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.set-resolution`tChoose the resolution used when baking nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tscreenshot.open-folder`tOpen the folder containing saved screenshots.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.settings`tOpen the Build settings for the current project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.multi-combine`tCombine multiple selected nodes using Combine.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.combine-inputs`tCreate a Combine setup using the selected nodes as inputs.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.layout.reset`tReset the workspace layout.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.check-updates`tCheck for new version of Gaea.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.shortcuts`tShow a list of shortcuts.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.mark-for-save`tMark the selected node for build output.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.add-note`tAdd a note to the graph for labels or documentation.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.cancel-or-reset`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.multi-mixer`tCombine multiple selected nodes using Mixer.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.export-macro`tExport a macro for reuse in other projects.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.replace`tReplace the selected node while preserving the surrounding graph where possible.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.refresh`tRebuild the selected node to refresh its result.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.disconnect`tDisconnect the selected node from its graph connections.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.batch`tRun builds using saved build profiles or batch configurations.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.connection-interjectnode`tInsert a node into an existing connection.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.undo`tUndo the most recent change.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.redo`tRedo the most recently undone change.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.copy`tCopy the current selection to the clipboard.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`ttools.diagnostics`tOpen Gaea diagnostics and troubleshooting tools.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.duplicate`tCreate a copy of the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tviewport.set-mask-color`tChoose the color used to display masks in the viewport.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tInputBox.txbName.ToolTip`tEnter the name of the preset
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.zoom-selection`tZoom the graph to fit the selected nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.gates`tBake nodes required by Gate nodes in the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.add-modifier-menu`tOpen the menu for adding a modifier to the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell..whats-new`tView information about new features and recent changes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tscreenshot.set-supersample`tSet the supersampling level used when capturing screenshots.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.auto-layout`tAutomatically arrange nodes to improve graph layout.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.align-top`tAlign the selected nodes by their top edges.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.paste`tPaste clipboard contents.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.portal-menu`tOpen the Portal menu to create, remove, or connect Portal connections for the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.gaea-button`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell..license-manager`tOpen license management and activation options.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.connections`tShow or focus the Connections panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.combine-mixer`tCreate a Mixer setup using the selected nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.bypass`tTemporarily pass data around the selected node without deleting it.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell..check-updates`tCheck whether a newer version of Gaea is available.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tautosave.set-interval-minutes`tSet how often Gaea creates or reminds you about Autosave points.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.show-metrics`tShow performance metrics on nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.import-macro`tImport a macro into the current project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.import-image`tImport an image for use in the current project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.align-center-horizontal`tAlign the selected nodes along a common horizontal center.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.import-graph`tImport a graph into the current project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.snap-to-grid`tMake moved graph items align to the grid.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.hide-metrics`tHide performance metrics on nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.toggle-metrics`tShow or hide performance metrics on nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.cut`tCut the current selection to the clipboard.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.create-group`tCreate a collapsible group for organizing nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.export-graph`tExport the selected graph for reuse elsewhere.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tautosave.open`tOpen an Autosave recovery point.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.save-incremental`tSave a new incremented copy of the current project without overwriting the previous copy.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.minimize`tMinimize the Gaea window.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.cycle-render-intent`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tscreenshot.save-viewport`tSave a screenshot of the viewport.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`ttools.gaea-to-houdini`tOpen the Gaea2Houdini integration tools.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.clear-passive-cache`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.show-viewport`tShow the selected node in the viewport.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.zoom-extents`tZoom the graph to show all nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.zoom-out`tZoom out of the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.zoom-100`tReset the graph to its default zoom level.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.refresh-selected-or-all`tRefresh the selected nodes, or all nodes when nothing is selected.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.select-descendants`tSelect all nodes downstream of the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tengine.clear-cache`tClear cache from all nodes. This will require all nodes to be rebuilt. Use when something is wrong or you need to refresh all nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.options`tChange Gaea's Preferences and User Options to customize how Gaea works to your preferences.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.open-folder`tOpen the folder containing build output files.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.regions`tOpen region controls for building or refining selected areas of the terrain separately.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tautosave.open-entry`tOpen the selected Autosave entry.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tviewport.toggle-2d`tSwitch between the 2D and 3D viewport modes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell..shortcuts`tView and customize keyboard shortcuts.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.lock-preview`tLock the viewport preview to this node so upstream edits are shown through this point in the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.load-cache`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.readouts`tShow or focus the Readouts panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.toggle-gizmo`tShow or hide the selected node's viewport gizmo, when available.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.variables`tShow or focus the Variables panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.about`tView Gaea version, license, and application information.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.chokepoint`tInsert a Chokepoint to make downstream connections easier to reorganize.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.graph`tShow or focus the Graph panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.build`tShow or focus the Build panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.unbake-selected`tRemove baking from the selected nodes so they can be recalculated and edited normally.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.selected`tBake the selected nodes so their current results can be reused without recalculating them.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.align-bottom`tAlign the selected nodes by their bottom edges.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.bookmark`tBookmark the selected node for quick navigation later.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.repair`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tautosave.revert-to-saved`tDiscard unsaved changes and return to the last manually saved version.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tview.toggle-data-view-collapse`tExpand or collapse the Data View.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.layout.remember`tRemember the current workspace layout when Gaea closes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tpreview.set-resolution`tChange the resolution used for interactive previews.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.close-window`tClose the current window.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.connection-delete`tDelete the selected connection between nodes.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.refresh-all`tRebuild all nodes in the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.paste-nodes`tPaste copied or cut nodes into the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.import-torlet`t
+Gaea.dll`tGaea.g.resources`tthemes/styles/qicon.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/arc/darktheme.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tcontrols/toolbox/toolboxpanel.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tresources/cursors/gaea.cur`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/_bitmaps.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tGaea.g.resources`tthemes/styles/qparam.baml`tSystem.IO.UnmanagedMemoryStream
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.network`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.nudge-nodes.up`tMove the selected nodes slightly upward.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.open`tOpen an existing terrain project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.exit`tExit Gaea.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.save`tSave changes to the current terrain project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.maximize`tMaximize or restore the Gaea window.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tui.set-scale`tChange the scale of the Gaea user interface.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell..commandfinder`tSearch for and run Gaea commands from one place.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.nudge-nodes`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.align-right`tAlign the selected nodes by their right edges.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tengine.rebuild-all`tForce all nodes to rebuild.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.record-animation`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tviewport.toggle-flat`tTemporarily show color or mask data without a terrain underlay.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.open-last-state-debug`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.persist-data`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tpreview.toggle-tile-preview`tToggle tiled preview mode.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.align-middle-vertical`tAlign the selected nodes along a common vertical middle.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`ttools.console`tOpen the Gaea console.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.license-manager`tLoad a new license, or manage existing license.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.lock`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`ttools.verbose-logging`tEnable or disable more detailed diagnostic logging.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.viewport`tShow or focus the Viewport panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.distribute-horizontal`tSpace the selected nodes evenly from left to right.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.group-or-ungroup`tGroup the selected nodes, or remove them from their current group.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.reset-defaults`tReset the selected node to its default settings.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.convert-selected-connections-to-portals`tReplace the selected visible connections with Portal connections to reduce graph clutter.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tscreenshot.save-viewport-as`tSave the viewport screenshot to a chosen file.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.new-tab`tCreate a new graph tab to organize part of the terrain graph separately.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tedit.paste-properties`tApply copied properties to the selected node.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.multi-layers`tCombine multiple selected nodes using Layers.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.unbake-all`tRemove baking from all baked nodes in the project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.export`tBuild the project outputs using the current Build settings.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.nudge-nodes.right`tMove the selected nodes slightly to the right.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.select-all`tSelect all items in the current graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbuild.statistics`tShow statistics for the current or most recent build.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.terminal`tShow or focus the Terminal panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.toggle-expansion`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.quick-navigation`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.open-examples`tBrowse and open example projects.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell.whats-new`tSee what's new in this version of Gaea.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tnode.distribute-vertical`tSpace the selected nodes evenly from top to bottom.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.new`tCreate a new terrain project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.nudge-nodes.left`tMove the selected nodes slightly to the left.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.nudge-nodes.down`tMove the selected nodes slightly downward.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`ttools.artifact-explorer`tOpen the Artifact Manager to manage Gaea files, Cache folders, and other such data repositories.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`ttools.gaea-to-unreal`tOpen the Gaea2Unreal integration tools.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.zoom-in`tZoom in on the graph.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tbake.passive-when-idle`t
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tengine.clean-memory`tClean or optimize memory for more efficiency.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`twindow.properties`tShow or focus the Properties panel.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tfile.open-last`tOpen the most recently used terrain project.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tautosave.reset`tRestart the current Autosave interval timer.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tshell..options`tOpen Gaea settings and preferences.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.CommandDescriptions.resources`tgraph.snap-to-items`tMake moved graph items align with nearby items.
+Gaea.dll`tQuadSpinner.Gaea.Resources.Localization.Statuses.resources`tLicense_Floating_Released_Msg`tLicense has been released.

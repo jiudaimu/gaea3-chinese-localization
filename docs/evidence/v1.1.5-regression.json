@@ -1,0 +1,29 @@
+{
+  "packageVersion": "1.1.5",
+  "gaeaVersion": "3.0.0.3000",
+  "zip": "8995BC435B20331FFDD5F0383394EB427A13E63C0251218BEED873A85983DB08",
+  "build": "PASS",
+  "isolatedPackage": [
+    "archive-privacy",
+    "install",
+    "check",
+    "launcher",
+    "reject-modified-ui",
+    "repair",
+    "english-restore"
+  ],
+  "newTranslation": {
+    "source": "Equalize Amount",
+    "target": "均衡量",
+    "catalog": "Localization/nodes.zh-CN.json"
+  },
+  "actualInstall": {
+    "packageVersion": "1.1.5",
+    "check": "PASS",
+    "nativeGuideModified": false,
+    "nativeGuideSha256": "CF2C1770415E34E8EDE65A21891AC02D29C8CFEB5F168D2E54F66521D1908775"
+  },
+  "ordinaryEnglishUnresolvedCount": 0,
+  "reservedTechnicalEnglishCount": 47,
+  "testedAt": "2026-12-20T20:20:00+08:00"
+}

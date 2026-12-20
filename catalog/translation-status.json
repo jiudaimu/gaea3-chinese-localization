@@ -1,0 +1,14 @@
+{
+  "version": "3.0.0.3000",
+  "sourceCount": 4700,
+  "translatedCount": 4694,
+  "pendingCount": 0,
+  "pending": [],
+  "source": "Gaea 3 resources + Gaea 2 dictionary overlap + deterministic machine translation rules",
+  "helpTermCount": 1331,
+  "helpDescriptionCount": 2253,
+  "helpUnresolvedCount": 47,
+  "helpOrdinaryEnglishUnresolvedCount": 0,
+  "coverageReport": "translation-coverage.json",
+  "documentedNodeCount": 176
+}
