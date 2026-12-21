@@ -2,7 +2,7 @@
 param(
     [string]$Root = '',
     [ValidatePattern('^\d+\.\d+\.\d+$')]
-    [string]$LocalizationVersion = '1.1.5',
+    [string]$LocalizationVersion = '1.1.6',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$GaeaVersion = '3.0.0.3000',
     [switch]$Build
@@ -16,6 +16,7 @@ if ([string]::IsNullOrWhiteSpace($Root)) {
 }
 $Root = [IO.Path]::GetFullPath($Root)
 $catalog = Join-Path $Root 'catalog'
+& (Join-Path $Root 'src\tools\Test-NodeNames.ps1')
 $packageBase = "Gaea-$GaeaVersion-简体中文维护包-v$LocalizationVersion"
 $artifacts = Join-Path $Root 'artifacts'
 $package = [IO.Path]::GetFullPath((Join-Path $artifacts $packageBase))
@@ -137,6 +138,10 @@ Gaea 原版版本：$GaeaVersion
 5. 中文帮助文件位于 Gaea 安装目录的 Localization\Docs.zh-CN。
 6. 原生 Resources\Documentation\guide.html 始终保持不变；请使用“Gaea 3 中文帮助”快捷方式打开中文帮助。
 
+## 双语节点
+
+节点以“中文（英文原名）”显示，长名称会自动换行。在节点图按 Tab，输入“侵蚀”或“ero”即可搜索。已自定义的节点名保持原样。
+
 ## 兼容性
 
 本包严格锁定 Gaea $GaeaVersion。官方更新后若版本或文件哈希不匹配，启动器会拒绝加载汉化并提示使用英文。
@@ -172,13 +177,14 @@ pause
 "@ | Set-Content (Join-Path $package $item.Name) -Encoding ASCII
 }
 Copy-Item (Join-Path $PSScriptRoot 'Manage-Gaea3Localization.ps1') (Join-Path $package 'Manage-Gaea3Localization.ps1') -Force
+Copy-Item (Join-Path $Root 'LICENSE') $package -Force
 
-$zip = Join-Path $artifacts "$packageBase.zip"
+$zip = Join-Path $artifacts "Gaea-$GaeaVersion-zh-CN-v$LocalizationVersion.zip"
 if (Test-Path -LiteralPath $zip) {
     Remove-Item -LiteralPath $zip -Force
 }
 $releaseFiles = @('payload', '安装或修复中文.cmd', '恢复英文.cmd', '检查安装.cmd', '使用说明.md',
-    'files.json', 'Manage-Gaea3Localization.ps1', 'NOTICE.md') | ForEach-Object { Join-Path $package $_ }
+    'files.json', 'Manage-Gaea3Localization.ps1', 'NOTICE.md', 'LICENSE') | ForEach-Object { Join-Path $package $_ }
 Compress-Archive -LiteralPath $releaseFiles -DestinationPath $zip -CompressionLevel Optimal
 Write-Host "Package: $package"
 Write-Host "Zip: $zip"

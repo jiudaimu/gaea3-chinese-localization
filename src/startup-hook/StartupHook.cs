@@ -35,7 +35,7 @@ public static class StartupHook
     }
 }
 
-internal static class Gaea3Localization
+internal static partial class Gaea3Localization
 {
     private const uint TaskDialogSetElementText = 0x0400 + 108;
     private const int TaskDialogContent = 0;
@@ -112,7 +112,7 @@ internal static class Gaea3Localization
         {
             TranslateElement(element);
             TranslateToolTip(element);
-        ObserveToolTip(element);
+            ObserveToolTip(element);
         }
         catch (Exception error)
         {
@@ -177,6 +177,8 @@ internal static class Gaea3Localization
 
     private static void OnTextChanged(object sender, TextChangedEventArgs args)
     {
+        if (sender is TextBox search && !search.IsReadOnly)
+            QueueNodeSearch(search);
         if (sender is TextBox textBox && !textBox.IsKeyboardFocusWithin)
         {
             TranslateTextBox(textBox);
@@ -603,6 +605,7 @@ internal static class Gaea3Localization
 
     private static void TranslateTextBlock(TextBlock control)
     {
+        if (TranslateNodeTitle(control)) return;
         if (TryTranslate(control.Text, out var target))
         {
             control.SetCurrentValue(TextBlock.TextProperty, target);
@@ -639,11 +642,8 @@ internal static class Gaea3Localization
 
     private static void TranslateContentControl(ContentControl control)
     {
-        if (control is Button && control.Content is string name && Nodes.Nodes.TryGetValue(name, out var node))
-        {
-            control.SetCurrentValue(ContentControl.ContentProperty, node.DisplayName);
-        }
-        else if (control.Content is string source && TryTranslate(source, out var target))
+        if (IsLibraryButton(control) || control.GetType().Name == "TVINode") return;
+        if (control.Content is string source && TryTranslate(source, out var target))
         {
             control.SetCurrentValue(ContentControl.ContentProperty, target);
         }
@@ -655,6 +655,8 @@ internal static class Gaea3Localization
 
     private static void TranslateContentPresenter(ContentPresenter control)
     {
+        if (control.TemplatedParent is ContentControl owner && IsLibraryButton(owner) ||
+            control.Name == "PART_Header" && Ancestor(control, "TVINode") != null) return;
         if (control.Content is string source && TryTranslate(source, out var target))
         {
             control.SetCurrentValue(ContentPresenter.ContentProperty, target);
@@ -675,6 +677,7 @@ internal static class Gaea3Localization
 
     private static void TranslateHeaderedItemsControl(HeaderedItemsControl control)
     {
+        if (control.GetType().Name == "TVINode") return;
         if (control.Header is string source && TryTranslate(source, out var target))
         {
             control.SetCurrentValue(HeaderedItemsControl.HeaderProperty, target);
@@ -691,6 +694,7 @@ internal static class Gaea3Localization
 
     private static void TranslateToolTip(FrameworkElement element)
     {
+        if (TranslateNodeTip(element)) return;
         if (element.ToolTip is string source && TryTranslate(source, out var target))
         {
             element.SetCurrentValue(FrameworkElement.ToolTipProperty, target);
@@ -854,13 +858,13 @@ internal static class Gaea3Localization
         var normalized = source.Replace("\r\n", "\n", StringComparison.Ordinal).Replace('\r', '\n');
         var inlineSummary = Regex.Match(
             normalized,
-            @"^\s*Name\s*:\s*(?<name>.*?)\s+Type\s*:\s*(?<type>.*?)\s+State\s*:\s*(?<state>.*?)\s+Build\s+Time\s*:\s*(?<time>.*?)(?<tail>\s+The\s+port\b.*)?\s*$",
+            @"^\s*Name\s*:\s*(?<name>.*?)\s+Type\s*:\s*(?<type>.*?)\s+State\s*:\s*(?<state>.*?)\s+Build\s+Time\s*:\s*(?<time>[^\n]*?)(?<tail>\s+(?:The|Required)\s+port\b.*)?\s*$",
             RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant);
         if (inlineSummary.Success)
         {
             var translatedSummary = new[]
             {
-                $"名称：{TranslateNodeLabel(inlineSummary.Groups["name"].Value.Trim())}",
+                $"名称：{TranslateInstanceName(inlineSummary.Groups["name"].Value.Trim(), inlineSummary.Groups["type"].Value.Trim())}",
                 $"类型：{TranslateNodeLabel(inlineSummary.Groups["type"].Value.Trim())}",
                 $"状态：{TranslateStatusLabel(inlineSummary.Groups["state"].Value.Trim())}",
                 $"构建用时：{TranslateDurationLabel(inlineSummary.Groups["time"].Value.Trim())}",
@@ -870,7 +874,7 @@ internal static class Gaea3Localization
             {
                 var port = Regex.Match(
                     tail,
-                    @"^The\s+port\s+(?<port>[^.]+)\s+is\s+required\s+and\s+is\s+not\s+connected\.?$",
+                    @"^(?:The\s+port\s+(?<port>[^.]+)\s+is\s+required\s+and\s+is|Required port \[(?<port>[^\]]+)\])\s+not\s+connected\.?$",
                     RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
                 if (port.Success)
                 {
@@ -902,7 +906,8 @@ internal static class Gaea3Localization
                 RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
             if (match.Success)
             {
-                translatedLines[index] = $"名称：{TranslateNodeLabel(match.Groups["value"].Value.Trim())}";
+                var typeLine = Regex.Match(normalized, @"(?im)^\s*Type\s*:\s*(?<type>.+)$");
+                translatedLines[index] = $"名称：{TranslateInstanceName(match.Groups["value"].Value.Trim(), typeLine.Groups["type"].Value.Trim())}";
                 recognizedSummary = true;
                 changed = true;
                 continue;
@@ -1000,15 +1005,7 @@ internal static class Gaea3Localization
 
     private static string TranslateNodeLabel(string value)
     {
-        if (Nodes.Nodes.TryGetValue(value, out var node) && !string.IsNullOrWhiteSpace(node.DisplayName))
-        {
-            return node.DisplayName;
-        }
-        if (Nodes.Terms.TryGetValue(value, out var term) && !string.IsNullOrWhiteSpace(term))
-        {
-            return term;
-        }
-        return value;
+        return NodeNames.GetValueOrDefault(value, value);
     }
 
     private static string TranslateStatusLabel(string value) =>

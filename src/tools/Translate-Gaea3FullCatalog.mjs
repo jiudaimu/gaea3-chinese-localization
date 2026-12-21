@@ -1,15 +1,17 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
+import { bilingualName, localizeNodeHeadings } from "./NodeNames.mjs";
 
-const root = path.resolve(process.argv[2] ?? path.join(import.meta.dirname, ".."));
+const root = path.resolve(process.argv[2] ?? path.join(import.meta.dirname, "../.."));
 const install = process.env.GAEA3_INSTALL ?? "C:\\Program Files\\QuadSpinner\\Gaea 3";
 const output = path.join(root, "catalog");
-const docsOutput = path.join(root, "docs.zh-CN");
+const docsOutput = path.join(root, "docs", "help");
 const sourceDocs = path.join(install, "Resources", "Documentation");
 const helpPath = path.join(sourceDocs, "Help.json");
-const oldNodesPath = path.join(root, "..", "official-localization-2.3.1", "payload", "HelpCenter", "Content", "nodes.zh-CN.json");
-const oldUiPath = path.join(root, "..", "official-localization-2.3.1", "build", "ui.zh-CN.json");
+const legacyRoot = path.join(root, "official-localization-2.3.1");
+const oldNodesPath = path.join(legacyRoot, "payload", "HelpCenter", "Content", "nodes.zh-CN.json");
+const oldUiPath = path.join(legacyRoot, "build", "ui.zh-CN.json");
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const readJson = async file => JSON.parse(await fs.readFile(file, "utf8"));
@@ -314,11 +316,11 @@ const newNames = {
   TriplanarDisplacement: "三平面位移", Vector: "矢量绘制",
 };
 const nodeEntries = {};
-const legacyNames = (await readJson(path.join(root, "..", "official-localization-2.3.1", "build", "nodes.zh-CN.json"))).Nodes;
+const legacyNames = (await readJson(path.join(legacyRoot, "build", "nodes.zh-CN.json"))).Nodes;
 for (const { Name } of help) {
   const display = newNames[Name] ?? legacyNames[Name]?.DisplayName;
   if (!display || !isChinese(display)) throw Error(`Missing node translation: ${Name}`);
-  nodeEntries[Name] = { DisplayName: display.replace(`（${Name}）`, "") };
+  nodeEntries[Name] = { DisplayName: bilingualName(Name, display) };
 }
 const sourceSha256 = sha256(await fs.readFile(helpPath));
 await fs.writeFile(path.join(output, "nodes.zh-CN.json"), JSON.stringify({
@@ -397,6 +399,7 @@ for (const source of [...helpNames].sort()) {
   }
   termKeys.add(folded);
   const target = runtimeUi[source] ?? nodeEntries[source]?.DisplayName ?? terms.get(source) ?? source;
+  // A generic term can also be a parameter or command (Height, Export, ...).
   bilingualTerms[source] = target.replace(`（${source}）`, "");
 }
 const descriptionsCatalog = {};
@@ -545,7 +548,7 @@ async function translateHtml(fileName) {
   const html = records.map(record => record.text === null
     ? record.part
     : record.leading + (translated.get(record.text) ?? record.text) + record.trailing).join("");
-  return html.replace('<html lang="en">', '<html lang="zh-CN">')
+  return localizeNodeHeadings(source, html, nodeEntries).replace('<html lang="en">', '<html lang="zh-CN">')
     .replace(/(aria-label|placeholder)="([^"]+)"/g, (full, attr, text) =>
       runtimeUi[text] ? `${attr}="${runtimeUi[text]}"` : full)
     .replace("No results. Try a node name or a broader term.", "未找到结果。请尝试节点名称或更宽泛的关键词。")

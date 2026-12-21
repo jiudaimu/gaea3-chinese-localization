@@ -1,0 +1,166 @@
+using System.Globalization;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Controls.Primitives;
+using System.Windows.Documents;
+using System.Windows.Media;
+using System.Windows.Threading;
+
+internal static partial class Gaea3Localization
+{
+    // Help.json and the actual toolbox in build 3000 use two different spellings.
+    private static readonly Lazy<Dictionary<string, string>> Names = new(() =>
+    {
+        var names = Nodes!.Nodes.ToDictionary(x => x.Key, x => x.Value.DisplayName, StringComparer.Ordinal);
+        foreach (var (id, doc) in new[] { ("FlowMap", "Flow"), ("MathX", "Math") })
+            if (names.TryGetValue(doc, out var label)) names[id] = label;
+        return names;
+    });
+    private static Dictionary<string, string> NodeNames => Names.Value;
+    private static readonly Brush Secondary = CreateSecondaryBrush();
+    private static Brush CreateSecondaryBrush()
+    {
+        var brush = new SolidColorBrush(Color.FromRgb(172, 178, 184));
+        brush.Freeze();
+        return brush;
+    }
+
+    private static FrameworkElement? Ancestor(DependencyObject element, string type)
+    {
+        for (var parent = VisualTreeHelper.GetParent(element); parent != null; parent = VisualTreeHelper.GetParent(parent))
+            if (parent is FrameworkElement f && f.GetType().Name == type) return f;
+        return null;
+    }
+
+    private static bool IsLibraryButton(ContentControl control) => control is Button { Tag: string id } &&
+        NodeNames.ContainsKey(id) && VisualTreeHelper.GetParent(control) is UniformGrid &&
+        Ancestor(control, "ToolboxPanel") != null;
+
+    private static string TranslateInstanceName(string name, string type) =>
+        name == type || TranslateNodeLabel(name) == TranslateNodeLabel(type) ? TranslateNodeLabel(type) : name;
+
+    private static void SizeLibrary(UniformGrid grid)
+    {
+        if (grid.ActualWidth <= 0) return;
+        int columns = Math.Max(1, (int)(grid.ActualWidth / 128));
+        if (grid.Columns != columns) grid.SetCurrentValue(UniformGrid.ColumnsProperty, columns);
+    }
+
+    private static void LibraryResized(object sender, SizeChangedEventArgs e) => SizeLibrary((UniformGrid)sender);
+
+    private static bool TranslateNodeTitle(TextBlock text)
+    {
+        string? id = null;
+        double width = double.PositiveInfinity;
+        bool graph = text.Name is "PART_MainContent" or "PART_Name2";
+        if (graph && text.DataContext != null)
+        {
+            id = text.DataContext.GetType().Name;
+            if (text.Name == "PART_MainContent") width = 155;
+        }
+        else if (text.Name == "mnuText" && Ancestor(text,"MenuItem")?.Name == "mnuFamily")
+        {
+            id = text.Text switch { "Flow (FlowMap)" => "Flow", "Math (MathX)" => "Math", _ => text.Text };
+            if (!NodeNames.ContainsKey(id)) return true;
+        }
+        else if (text.DataContext?.GetType().Name == "FoundItem" && VisualTreeHelper.GetParent(text) is DockPanel panel &&
+                 panel.Children[^1] == text)
+        {
+            var item = text.DataContext;
+            var kind = Property(item,"Type")?.ToString();
+            if (kind == "ExistingNodes") id = Property(Property(item,"Metadata"),"Name") as string;
+            else if (kind == "Nodes") id = Property(item,"Name") as string;
+            else return false;
+            if (Ancestor(text,"MenuItem") is MenuItem menu) menu.MinWidth = 320;
+            width = 190;
+        }
+        else if (text.DataContext is string && VisualTreeHelper.GetParent(text) is ContentPresenter presenter)
+        {
+            if (presenter.TemplatedParent is Button button && IsLibraryButton(button))
+            {
+                var grid = (UniformGrid)VisualTreeHelper.GetParent(button);
+                if (grid.Children[0] == button)
+                {
+                    grid.SizeChanged -= LibraryResized;
+                    grid.SizeChanged += LibraryResized;
+                    SizeLibrary(grid);
+                }
+                id = button.Content as string;
+                width = Math.Max(50, grid.ActualWidth / Math.Max(1,grid.Columns) - 14);
+            }
+            else if (presenter.Name == "PART_Header" && Ancestor(text,"TVINode") is { } row)
+                id = Property(row,"Node")?.GetType().Name;
+            else return false;
+        }
+        else return false;
+
+        if (id == null || !NodeNames.TryGetValue(id, out var label)) return true;
+        // A user can rename Mountain to e.g. "Blur". Never translate that as a Blur node.
+        if (text.Text != id && text.Text.ReplaceLineEndings("") != label &&
+            !(text.Name == "mnuText" && text.Text is "Flow (FlowMap)" or "Math (MathX)") &&
+            (id, text.Text) is not (("FlowMap","Flow") or ("MathX","Math"))) return true;
+        if (text.MaxWidth != width) text.MaxWidth = width;
+        if (text.Inlines.Count >= 2 &&
+            LayoutWidths.TryGetValue(text, out var previous) && previous.Value == width) return true;
+        LayoutWidths.GetOrCreateValue(text).Value = width;
+        var split = label.LastIndexOf('（');
+        if (split < 1) return true;
+        var chinese = label[..split];
+        var english = label[split..];
+        var size = Math.Max(9, text.FontSize - 1);
+        var face = new Typeface(text.FontFamily,text.FontStyle,text.FontWeight,text.FontStretch);
+        double Measure(string s, double em) => new FormattedText(s, CultureInfo.CurrentUICulture,
+            FlowDirection.LeftToRight, face, em, Secondary, VisualTreeHelper.GetDpi(text).PixelsPerDip).WidthIncludingTrailingWhitespace;
+        bool wrap = Measure(chinese, text.FontSize) + Measure(english, size) + 3 > width;
+        if (text.Name == "PART_MainContent") text.Margin = new Thickness(50, wrap ? 5 : 14, 25, 0);
+        text.TextTrimming = TextTrimming.None;
+        text.TextWrapping = TextWrapping.Wrap;
+        text.Inlines.Clear();
+        text.Inlines.Add(new Run(chinese));
+        if (wrap) text.Inlines.Add(new LineBreak());
+        text.Inlines.Add(new Run(english) { FontSize = size, Foreground = Secondary, FontWeight = FontWeights.Normal });
+        return true;
+    }
+
+    private static readonly ConditionalWeakTable<TextBlock, StrongBox<double>> LayoutWidths = new();
+    private static bool TranslateNodeTip(FrameworkElement element)
+    {
+        if (element is TextBlock {Name: "PART_MainContent" or "PART_Name2"} title &&
+            element.ToolTip is string name && title.DataContext is { } node)
+        {
+            if (NodeNames.TryGetValue(name, out var display) && display == TranslateNodeLabel(node.GetType().Name))
+                title.SetCurrentValue(FrameworkElement.ToolTipProperty,display);
+            return true;
+        }
+        if (element.ToolTip is not ToolTip tip) return false;
+        var block = tip.Content as TextBlock;
+        var summary = tip.Content as string ?? block?.Text;
+        if (block?.Name == "PART_TooltipText" && string.IsNullOrEmpty(summary))
+            summary = new TextRange(block.ContentStart, block.ContentEnd).Text;
+        if (summary != null && summary.TrimStart().StartsWith("Name:",StringComparison.Ordinal) &&
+            summary.Contains("Type:") && TryTranslateDynamic(summary,out var translated))
+        {
+            var card = block ?? new TextBlock { TextWrapping = TextWrapping.Wrap, MaxWidth = 420, FontSize = tip.FontSize };
+            card.Inlines.Clear();
+            foreach (var line in translated.Split('\n'))
+            {
+                if (card.Inlines.Count > 0) card.Inlines.Add(new LineBreak());
+                var split = line.LastIndexOf('（');
+                if (split > 0 && (line.StartsWith("类型：") || line.StartsWith("名称：")) && NodeNames.ContainsValue(line[3..]))
+                {
+                    card.Inlines.Add(new Run(line[..split]));
+                    card.Inlines.Add(new Run(line[split..]) { FontSize = tip.FontSize - 1, Foreground = Secondary });
+                }
+                else card.Inlines.Add(new Run(line));
+            }
+            if (block == null) tip.SetCurrentValue(ContentControl.ContentProperty,card);
+            return true;
+        }
+        return false;
+    }
+
+    private const BindingFlags InstanceMembers = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;
+    private static object? Property(object? obj, string name) => obj?.GetType().GetProperty(name,InstanceMembers)?.GetValue(obj);
+}

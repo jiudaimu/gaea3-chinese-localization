@@ -37,6 +37,10 @@ jobs:
             Get-Content -LiteralPath $file -Raw -Encoding UTF8 | ConvertFrom-Json -AsHashtable | Out-Null
           }
 
+      - name: Validate bilingual node names
+        shell: pwsh
+        run: ./src/tools/Test-NodeNames.ps1
+
       - name: Build .NET projects
         shell: pwsh
         run: |
@@ -56,14 +60,9 @@ jobs:
       - name: Verify release hash
         shell: pwsh
         run: |
-          $zip = 'release/Gaea-3.0.0.3000-简体中文维护包-v1.1.5.zip'
-          if (-not (Test-Path -LiteralPath $zip)) {
-            Write-Host 'Release ZIP is intentionally kept as a GitHub Release asset; skipping local ZIP verification.'
-            exit 0
-          }
-          $manifest = Get-Content -LiteralPath 'release/SHA256SUMS-v1.1.5.txt' -Raw -Encoding UTF8
-          $expected = ($manifest -split '\s+')[0]
-          $actual = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash
-          if ($actual -ne $expected) {
-            throw "Release hash mismatch: $actual != $expected"
+          $manifest = Get-Content -LiteralPath 'release/SHA256SUMS-v1.1.6.txt' -Raw -Encoding UTF8
+          $expected, $name = $manifest.Trim() -split '\s+'
+          $receipt = Get-Content docs/evidence/package-test.json -Raw | ConvertFrom-Json
+          if ($expected -notmatch '^[0-9a-f]{64}$' -or $expected -ne $receipt.zip -or $name -cne "$($receipt.packageName).zip") {
+            throw 'Manifest does not match the tested package.'
           }

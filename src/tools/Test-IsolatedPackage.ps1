@@ -1,14 +1,14 @@
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $gaeaVersion = '3.0.0.3000'
-$localizationVersion = '1.1.5'
+$localizationVersion = '1.1.6'
 $packagePattern = "Gaea-$gaeaVersion-*-v$localizationVersion.zip"
 $workspace = (Resolve-Path "$PSScriptRoot\..\..").Path
 $stage = Join-Path $workspace ('.tmp-zh-test-' + [Guid]::NewGuid().ToString('N'))
 $app = Join-Path $stage 'app'
 $kit = Join-Path $stage 'package'
 $source = Join-Path $workspace '.tmp-gaea3-ui-fixture'
-$zip = (Get-ChildItem -LiteralPath $workspace -Recurse -File -Filter $packagePattern |
+$zip = (Get-ChildItem -LiteralPath "$workspace\artifacts" -File -Filter $packagePattern |
     Select-Object -First 1).FullName
 if ([string]::IsNullOrWhiteSpace($zip)) { throw "Package archive not found: $packagePattern" }
 $packageBase = [IO.Path]::GetFileNameWithoutExtension($zip)

@@ -1,0 +1,27 @@
+{
+  "packageVersion": "1.1.6",
+  "gaeaVersion": "3.0.0.3000",
+  "edition": "Community",
+  "zip": "9541710149CE05A56F2B6409806430818D52BD93B3172F248E9B7DEE9E4ADCB4",
+  "hookSha256": "1D9D1DDA4D6369859B479F8FC245984A9258549A6EFEE79821F2ABAE83AB2A2B",
+  "documentedNodes": 176,
+  "verifiedToolboxButtons": 171,
+  "guideTitles": 78,
+  "launcher": {
+    "compatible": true,
+    "window": "Gaea 3.0 (3000) - 未命名",
+    "observed": [
+      "山体（Mountain）",
+      "三维细胞噪声（Cellular3D）"
+    ]
+  },
+  "uiChecks": [
+    "山体：搜索并创建 Mountain，核对节点图、属性标题及悬停卡片",
+    "侵蚀：中文搜索出现 6 个匹配项，回车创建 Erosion",
+    "PlAnAr：命中 TriplanarDisplacement，搜索结果和节点标题均完整换行",
+    "流动纹理：命中 Flow，可创建 FlowMap",
+    "将 Mountain 自定义名称改为 Blur，名称字段仍为 Blur",
+    "未连接输入：中文提示保留端口 In"
+  ],
+  "scope": "在独立副本中验证；未逐个创建所有节点，未更改系统关联或桌面快捷方式。"
+}

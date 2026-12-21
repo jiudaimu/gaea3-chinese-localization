@@ -1,90 +1,55 @@
 <div align="center">
 
-<img src="docs/assets/hero-gaea3.png" alt="Gaea 3 简体中文维护包主视觉图" width="100%">
-
 # Gaea 3 简体中文维护包
 
-面向 **Gaea 3.0.0.3000** 的非官方简体中文界面、帮助与安装维护工具
+**按中文找节点，按英文对照教程。**
 
-[![当前版本](https://img.shields.io/github/v/release/jiudaimu/gaea3-chinese-localization?display_name=tag&style=flat-square&color=f0b429)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.5)
-[![兼容版本](https://img.shields.io/badge/Gaea-3.0.0.3000-25343d?style=flat-square)](#兼容性)
+[![下载 v1.1.6](https://img.shields.io/badge/下载-v1.1.6-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.6/Gaea-3.0.0.3000-zh-CN-v1.1.6.zip)
+[![兼容版本](https://img.shields.io/badge/Gaea-3.0.0.3000-25343d?style=flat-square)](#兼容性与安全边界)
 [![自动检查](https://img.shields.io/github/actions/workflow/status/jiudaimu/gaea3-chinese-localization/validate.yml?branch=main&style=flat-square&label=自动检查)](https://github.com/jiudaimu/gaea3-chinese-localization/actions)
 
-<p>
-<a href="https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.5">下载 v1.1.5</a>
-&nbsp;·&nbsp;
-<a href="docs/使用说明.md">安装说明</a>
-&nbsp;·&nbsp;
-<a href="#节点汉化效果">查看节点截图</a>
-&nbsp;·&nbsp;
-<a href="docs/构建说明.md">源码与构建</a>
-</p>
+[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.6) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
+
+<img src="docs/screenshots/node-mountain.png" width="345" alt="节点图中的山体（Mountain），输入和输出端口保留中文">
 
 </div>
 
-> 这是社区制作的非官方本地化补充，与 QuadSpinner 无隶属关系。汉化包不包含 Gaea 原版程序、许可证或破解内容；使用者必须自行拥有合法的 Gaea 安装。
+## 节点汉化效果
 
-## 当前发布
+节点名先显示中文，括号内保留英文原名。英文略小、颜色较浅，长名称会自动换行。你给节点起的名字保持原样，菜单和参数仍以简体中文为主。
 
-| 项目 | 内容 |
-| --- | --- |
-| 汉化包版本 | `v1.1.5` |
-| Gaea 原版版本 | `3.0.0.3000` |
-| 语言 | `zh-CN` |
-| Release 资产 | `Gaea-3.0.0.3000-zh-CN-v1.1.5.zip` |
-| 安装方式 | 外置词典、启动器和诊断工具，不修改 Gaea 原版文件 |
+![基础与地形分类中的双语节点，包括三维细胞噪声、山体和山脉](docs/screenshots/node-library.png)
 
-前往 [GitHub Releases](https://github.com/jiudaimu/gaea3-chinese-localization/releases) 下载发布包。Release 中同时提供 SHA-256 校验文件；ZIP 内部仍保留完整的简体中文包名称。
+在节点图按 **Tab**，输入「侵蚀」可以看到侵蚀、高级侵蚀和热侵蚀等节点。也可以输入 `ero` 或 `ERO`，再按回车创建节点。
 
-## 这份维护包包含什么
+<table>
+<tr><th width="55%">按中文搜索</th><th>按英文片段搜索</th></tr>
+<tr>
+<td><img src="docs/screenshots/node-search.png" alt="输入侵蚀，显示六个相关节点和英文原名"></td>
+<td><img src="docs/screenshots/node-wrapping.png" alt="搜索 PlAnAr，三平面位移的英文名自动换行"><br><br>输入 <code>PlAnAr</code> 也能找到三平面位移。英文原名较长时会另起一行。</td>
+</tr>
+<tr><th>山体属性</th><th>悬停查看构建状态</th></tr>
+<tr>
+<td><img src="docs/screenshots/node-properties.png" alt="属性标题为山体（Mountain），参数为尺度、下切、平衡坡度"></td>
+<td align="center"><img src="docs/screenshots/node-tooltip.png" width="235" alt="悬停卡片中的双语名称、类型和中文状态"></td>
+</tr>
+</table>
 
-- Gaea 3 UI 词典：4700 条 UI 词条；
-- 节点名称、节点说明和中文帮助文档；
-- 中文启动器、诊断工具和安装维护脚本；
-- Gaea 3.0.0.3000 核心文件 SHA-256 校验；
-- 安装中文、检查安装、恢复英文和 `.terrain` 文件关联管理；
-- 版本不匹配时拒绝加载汉化并回退英文环境。
-
-词典以本机 Gaea 3 资源提取、既有 Gaea 2 中文术语和确定性翻译规则为基础。47 个技术标识、文件格式、节点 ID、API 名称和错误代码按原样保留；普通英文未翻译项为 0。
+以上均为 [v1.1.6 实机截图](docs/截图来源.md)。词典覆盖 176 个文档节点；本次测试的社区版节点库展示了 171 个按钮，全部已核对。实际可用节点由 Gaea 决定。
 
 ## 安装
 
-1. 关闭 Gaea 3。
-2. 下载 Release 中的 `Gaea-3.0.0.3000-zh-CN-v1.1.5.zip` 并解压。
-3. 以管理员身份运行 `安装或修复中文.cmd`。
-4. 使用桌面或开始菜单中的 **Gaea 3（中文）** 启动。
-5. 中文帮助可从 **Gaea 3 中文帮助** 快捷方式打开。
+1. 确认使用 **Gaea 3.0.0.3000**，关闭 Gaea 和相关构建任务。
+2. [下载 v1.1.6 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.6/Gaea-3.0.0.3000-zh-CN-v1.1.6.zip) 并解压。升级旧版也可使用此包。
+3. 以管理员身份运行 `安装或修复中文.cmd`，从 **Gaea 3（中文）** 快捷方式启动。
+4. 使用 **Gaea 3 中文帮助** 查看指南。需要检查安装或切回英文时，分别运行 `检查安装.cmd` 或 `恢复英文.cmd`。
 
-如果需要恢复英文，运行 `恢复英文.cmd`。需要确认安装结果时，运行 `检查安装.cmd`。
+[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.6.txt) · [测试记录](docs/evidence/v1.1.6-regression.json)
 
-详细步骤、版本限制和恢复行为见 [安装说明](docs/使用说明.md)。
-
-## 节点汉化效果
-
-这里重点展示 Gaea 3.0.0.3000 的节点汉化：节点库分类、节点名称、工作台菜单和节点设置均来自软件内实际截图。部分技术标识会保留英文，这是为了避免改变原始参数含义。
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/node-workbench-zh.jpeg" alt="Gaea 3 中文节点工作台"></td>
-    <td width="50%"><img src="docs/screenshots/node-library-zh.jpeg" alt="Gaea 3 中文节点库"></td>
-  </tr>
-  <tr>
-    <td align="center">Gaea 3 中文节点工作台</td>
-    <td align="center">节点库分类与节点名称</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/node-settings-zh.jpeg" alt="Gaea 3 中文节点设置"></td>
-    <td width="50%"><img src="docs/screenshots/main-zh.jpeg" alt="Gaea 3 中文主界面与节点库"></td>
-  </tr>
-  <tr>
-    <td align="center">节点设置页</td>
-    <td align="center">中文工作台与节点库</td>
-  </tr>
-</table>
 
 ## 兼容性与安全边界
 
-- 当前 Release 严格面向 `Gaea 3.0.0.3000`；
+- 当前版本 严格面向 `Gaea 3.0.0.3000`；
 - 启动器会校验 Gaea 3 核心文件哈希，官方版本变更后会拒绝加载；
 - 中文帮助放在 `Localization\Docs.zh-CN\guide.zh-CN.html`；
 - 原生 `Resources\Documentation\guide.html` 保持不变；
@@ -97,7 +62,7 @@
 catalog/       中文词典、覆盖率和翻译状态
 src/           启动器、诊断工具、探针和构建脚本源码
 docs/          安装说明、中文帮助、截图和验证记录
-release/       当前 Release 的校验元数据
+release/       当前版本 的校验元数据
 .github/       GitHub Actions 自动检查
 ```
 
@@ -105,7 +70,7 @@ release/       当前 Release 的校验元数据
 
 ## 源码与构建
 
-构建环境为 Windows、.NET 8 SDK 和 PowerShell。先阅读 [构建说明](docs/构建说明.md)，再根据需要构建四个 .NET 项目。仓库中的自动检查会验证 JSON 文件格式、项目文件、`.NET` 构建和当前 Release 校验值。
+构建环境为 Windows、.NET 8 SDK 和 PowerShell。先阅读 [构建说明](docs/构建说明.md)，再根据需要构建四个 .NET 项目。仓库中的自动检查会验证 JSON 文件格式、项目文件、`.NET` 构建和当前版本 校验值。
 
 ## 许可证
 
