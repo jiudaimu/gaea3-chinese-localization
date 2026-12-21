@@ -40,6 +40,7 @@ const runtimeUi = {
   "Portals": "门户", "Other Commands": "其他命令", "Empty": "空", "Dismiss": "关闭提示",
   "Build HQ Preview (Up to current node)": "构建高质量预览（截至当前节点）",
   "Toggle 2D Viewport Area": "显示或隐藏二维视口", "Toggle Node Metrics": "切换节点指标",
+  "Migration Report": "迁移报告", "Loading migration report…": "正在加载迁移报告…",
   "Show Migration Report": "显示迁移报告", "Set Group Color": "设置组颜色",
   "Set Group Icon": "设置组图标", "Set Connection Color": "设置连线颜色",
   "Engine on. Click to suspend.": "引擎运行中。点击暂停。", "Lock viewport to this node": "将视口锁定到此节点",

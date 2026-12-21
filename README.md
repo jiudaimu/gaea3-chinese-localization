@@ -4,11 +4,11 @@
 
 **按中文找节点，按英文对照教程。**
 
-[![下载 v1.1.6](https://img.shields.io/badge/下载-v1.1.6-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.6/Gaea-3.0.0.3000-zh-CN-v1.1.6.zip)
+[![下载 v1.1.7](https://img.shields.io/badge/下载-v1.1.7-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.7/Gaea-3.0.0.3000-zh-CN-v1.1.7.zip)
 [![兼容版本](https://img.shields.io/badge/Gaea-3.0.0.3000-25343d?style=flat-square)](#兼容性与安全边界)
 [![自动检查](https://img.shields.io/github/actions/workflow/status/jiudaimu/gaea3-chinese-localization/validate.yml?branch=main&style=flat-square&label=自动检查)](https://github.com/jiudaimu/gaea3-chinese-localization/actions)
 
-[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.6) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
+[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.7) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
 
 <img src="docs/screenshots/node-mountain.png" width="345" alt="节点图中的山体（Mountain），输入和输出端口保留中文">
 
@@ -35,21 +35,46 @@
 </tr>
 </table>
 
-以上均为 [v1.1.6 实机截图](docs/截图来源.md)。词典覆盖 176 个文档节点；本次测试的社区版节点库展示了 171 个按钮，全部已核对。实际可用节点由 Gaea 决定。
+词典覆盖 176 个文档节点。上面的六张[节点实机截图](docs/截图来源.md)来自 v1.1.6，实际可用节点由 Gaea 版本和授权决定。
+
+## v1.1.7 实机效果
+
+「执行构建」下方的节点树也能中英对照。旧版地形中的「卫星贴图（SatMap）」保留原名，自己修改过的节点名称按原样显示。
+
+<img src="docs/screenshots/build-tree.png" width="454" alt="构建节点树中的山体、高级侵蚀、卫星贴图和合并等双语节点">
+
+锁定预览后，山体属性栏会用两行中文提示当前更改是否可见。
+
+<img src="docs/screenshots/preview-lock.png" width="683" alt="山体（Mountain）的属性栏提示：此节点不在锁定节点的下游。当前预览不会显示这里的更改。">
+
+打开旧版地形，在 **项目 → 显示迁移报告** 中查看变更。输入「合并」或 `Combine` 都能找到合并节点，再加 `#699` 可以定位到具体记录。
+
+![迁移报告中的双语节点、属性变更和迁移去向](docs/screenshots/migration-nodes.png)
+
+<details>
+<summary>查看迁移报告总览和筛选栏</summary>
+
+![迁移报告的版本信息、六项统计、说明与筛选按钮](docs/screenshots/migration-report.png)
+
+</details>
+
+关闭有未保存更改的地形时，确认框沿用 Gaea 的深色样式。
+
+<img src="docs/screenshots/save-dialog-zh.png" width="624" alt="保存地形？保存、不保存、取消三个按钮">
 
 ## 安装
 
 1. 确认使用 **Gaea 3.0.0.3000**，关闭 Gaea 和相关构建任务。
-2. [下载 v1.1.6 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.6/Gaea-3.0.0.3000-zh-CN-v1.1.6.zip) 并解压。升级旧版也可使用此包。
+2. [下载 v1.1.7 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.7/Gaea-3.0.0.3000-zh-CN-v1.1.7.zip) 并解压。升级旧版也可使用此包。
 3. 以管理员身份运行 `安装或修复中文.cmd`，从 **Gaea 3（中文）** 快捷方式启动。
 4. 使用 **Gaea 3 中文帮助** 查看指南。需要检查安装或切回英文时，分别运行 `检查安装.cmd` 或 `恢复英文.cmd`。
 
-[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.6.txt) · [测试记录](docs/evidence/v1.1.6-regression.json)
+[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.7.txt) · [测试记录](docs/evidence/v1.1.7-regression.json)
 
 
 ## 兼容性与安全边界
 
-- 当前版本 严格面向 `Gaea 3.0.0.3000`；
+- 当前版本严格面向 `Gaea 3.0.0.3000`；
 - 启动器会校验 Gaea 3 核心文件哈希，官方版本变更后会拒绝加载；
 - 中文帮助放在 `Localization\Docs.zh-CN\guide.zh-CN.html`；
 - 原生 `Resources\Documentation\guide.html` 保持不变；
@@ -62,7 +87,7 @@
 catalog/       中文词典、覆盖率和翻译状态
 src/           启动器、诊断工具、探针和构建脚本源码
 docs/          安装说明、中文帮助、截图和验证记录
-release/       当前版本 的校验元数据
+release/       当前版本的校验元数据
 .github/       GitHub Actions 自动检查
 ```
 
@@ -70,7 +95,7 @@ release/       当前版本 的校验元数据
 
 ## 源码与构建
 
-构建环境为 Windows、.NET 8 SDK 和 PowerShell。先阅读 [构建说明](docs/构建说明.md)，再根据需要构建四个 .NET 项目。仓库中的自动检查会验证 JSON 文件格式、项目文件、`.NET` 构建和当前版本 校验值。
+构建环境为 Windows、.NET 8 SDK 和 PowerShell。先阅读 [构建说明](docs/构建说明.md)，再根据需要构建四个 .NET 项目。仓库中的自动检查会验证 JSON 文件格式、项目文件、`.NET` 构建和当前版本校验值。
 
 ## 许可证
 

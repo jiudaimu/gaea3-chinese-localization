@@ -11,7 +11,6 @@ using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Documents;
 using System.Windows.Media;
-using System.Windows.Interop;
 using System.Windows.Threading;
 
 public static class StartupHook
@@ -37,9 +36,6 @@ public static class StartupHook
 
 internal static partial class Gaea3Localization
 {
-    private const uint TaskDialogSetElementText = 0x0400 + 108;
-    private const int TaskDialogContent = 0;
-    private const int TaskDialogMainInstruction = 3;
     private static readonly string Root = Path.GetDirectoryName(typeof(Gaea3Localization).Assembly.Location)!;
     private static readonly string LogRoot = CreateLogRoot();
     private static readonly IReadOnlyDictionary<string, string> UiTranslations = LoadDictionary("ui.zh-CN.json");
@@ -50,8 +46,6 @@ internal static partial class Gaea3Localization
         new(ReferenceEqualityComparer<FrameworkElement>.Instance);
     private static readonly PropertyDescriptor? ToolTipDescriptor =
         TypeDescriptor.GetProperties(typeof(FrameworkElement))[nameof(FrameworkElement.ToolTip)];
-    private static readonly Dictionary<string, Window> DialogOverlays =
-        new(StringComparer.Ordinal);
     private static readonly bool Trace = Environment.GetEnvironmentVariable("GAEA_ZH_LOCAL_TRACE") == "1";
     [ThreadStatic]
     private static DispatcherTimer? Timer;
@@ -220,13 +214,10 @@ internal static partial class Gaea3Localization
 
     private delegate bool WindowCallback(IntPtr handle, IntPtr data);
     [DllImport("user32.dll")] private static extern bool EnumWindows(WindowCallback callback, IntPtr data);
-    [DllImport("user32.dll")] private static extern bool EnumChildWindows(IntPtr parent, WindowCallback callback, IntPtr data);
     [DllImport("user32.dll")] private static extern uint GetWindowThreadProcessId(IntPtr handle, out uint pid);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern int GetWindowText(IntPtr handle, StringBuilder text, int length);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern int GetClassName(IntPtr handle, StringBuilder text, int length);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern bool SetWindowText(IntPtr handle, string text);
-    [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern IntPtr SendMessageW(
-        IntPtr handle, uint message, IntPtr parameter, string text);
 
     private static string Caption(IntPtr handle)
     {
@@ -302,7 +293,6 @@ internal static partial class Gaea3Localization
     private static void LocalizeDialogs()
     {
         // Only replace known static labels in Gaea's own dialogs. Never click a choice.
-        var activeOverlays = new HashSet<string>(StringComparer.Ordinal);
         EnumWindows((handle, _) =>
         {
             GetWindowThreadProcessId(handle, out var pid);
@@ -313,217 +303,48 @@ internal static partial class Gaea3Localization
                 if (TryTranslate(title, out var fileTitle)) SetWindowText(handle, fileTitle);
                 return true;
             }
-            if (title is not ("CPU Performance Warning" or "CPU 性能警告" or "Save terrain?" or "保存地形？"))
-                return true;
-            if (TryTranslate(title, out var translated)) SetWindowText(handle, translated);
-            if (title is "CPU Performance Warning" or "CPU 性能警告")
-            {
-                try
-                {
-                    var root = AutomationElement.FromHandle(handle);
-                    var instruction = root.FindFirst(
-                        TreeScope.Descendants,
-                        new PropertyCondition(AutomationElement.AutomationIdProperty, "MainInstruction"))?.Current.Name;
-                    var content = root.FindFirst(
-                        TreeScope.Descendants,
-                        new PropertyCondition(AutomationElement.AutomationIdProperty, "ContentText"))?.Current.Name;
-                    SetTaskDialogElement(handle, TaskDialogMainInstruction, instruction ?? "CPU Performance Warning");
-                    SetTaskDialogElement(handle, TaskDialogContent, content ??
-                        "Gaea could not initialize the optimized JIT CPU backend and is using the slower AOT fallback instead. This may reduce CPU computation performance, but does not affect GPU acceleration. Would you like to generate a diagnostics log to help us investigate the issue?");
-                    CreateDialogOverlay(handle, "MainInstructionText", "CPU 性能警告", activeOverlays, bold: true);
-                    CreateDialogOverlay(handle, "ContentText",
-                        "Gaea 无法初始化优化的 JIT CPU 后端，已改用速度较慢的 AOT 后端。这可能会降低 CPU 计算性能，但不影响 GPU 加速。\n\n是否生成诊断日志，以便排查问题？",
-                        activeOverlays);
-                }
-                catch
-                {
-                    SetTaskDialogElement(handle, TaskDialogMainInstruction, "CPU Performance Warning");
-                }
-            }
-            else if (title is "Save terrain?" or "保存地形？")
-            {
-                try
-                {
-                    var root = AutomationElement.FromHandle(handle);
-                    var instruction = root.FindFirst(
-                        TreeScope.Descendants,
-                        new PropertyCondition(AutomationElement.AutomationIdProperty, "MainInstruction"))?.Current.Name;
-                    var content = root.FindFirst(
-                        TreeScope.Descendants,
-                        new PropertyCondition(AutomationElement.AutomationIdProperty, "ContentText"))?.Current.Name;
-                    SetTaskDialogElement(handle, TaskDialogMainInstruction, instruction ?? "Save terrain?");
-                    SetTaskDialogElement(handle, TaskDialogContent, content ??
-                        "There are unsaved changes in the current terrain. Do you want to save the current terrain before proceeding?");
-                    CreateDialogOverlay(handle, "MainInstructionText", "保存地形？", activeOverlays, bold: true);
-                    CreateDialogOverlay(handle, "ContentText",
-                        "当前地形存在未保存的更改。是否在继续前保存当前地形？",
-                        activeOverlays);
-                }
-                catch
-                {
-                    SetTaskDialogElement(handle, TaskDialogMainInstruction, "Save terrain?");
-                }
-            }
-            EnumChildWindows(handle, (child, _) =>
-            {
-                var key = Caption(child).Replace("&", "").Replace("\r", " ").Replace("\n", " ");
-                while (key.Contains("  ")) key = key.Replace("  ", " ");
-                if (key is "Yes" or "_Yes" or "No" or "_No" or "Cancel" or "_Cancel")
-                    key = key.TrimStart('_');
-                if (TryTranslate(key, out var text)) SetWindowText(child, text);
-                return true;
-            }, IntPtr.Zero);
-            try
-            {
-                var root = AutomationElement.FromHandle(handle);
-                foreach (AutomationElement child in root.FindAll(
-                    TreeScope.Descendants,
-                    System.Windows.Automation.Condition.TrueCondition))
-                {
-                    var name = child.Current.Name;
-                    var childHandle = child.Current.NativeWindowHandle;
-                    if (string.IsNullOrWhiteSpace(name)) continue;
-                    var clean = name.TrimStart('_');
-                    if (TryTranslate(clean, out var text) && childHandle != 0)
-                        SetWindowText(new IntPtr(childHandle), text);
-                    if (TryTranslate(clean, out var automationText))
-                    {
-                        TrySetAutomationText(child, automationText);
-                    }
-                    if (childHandle != 0)
-                    {
-                        // TaskDialog text is often materialized after the first pass.
-                        // Re-apply the translated value to every native child that exposes it.
-                        if (title is "CPU Performance Warning" or "CPU 性能警告")
-                        {
-                            if (clean.StartsWith("Gaea could not initialize the optimized JIT CPU backend", StringComparison.Ordinal))
-                                SetWindowText(new IntPtr(childHandle),
-                                    "Gaea 无法初始化优化的 JIT CPU 后端，已改用速度较慢的 AOT 后端。这可能会降低 CPU 计算性能，但不影响 GPU 加速。\r\n\r\n是否生成诊断日志，以便排查问题？");
-                            else if (clean == "CPU Performance Warning")
-                                SetWindowText(new IntPtr(childHandle), "CPU 性能警告");
-                        }
-                        else if (title is "Save terrain?" or "保存地形？")
-                        {
-                            if (clean.StartsWith("There are unsaved changes in the current terrain.", StringComparison.Ordinal))
-                                SetWindowText(new IntPtr(childHandle),
-                                    "当前地形存在未保存的更改。是否在继续前保存当前地形？");
-                            else if (clean == "Save terrain?")
-                                SetWindowText(new IntPtr(childHandle), "保存地形？");
-                        }
-                    }
-                }
-            }
-            catch
-            {
-            }
             return true;
         }, IntPtr.Zero);
-
-        foreach (var stale in DialogOverlays.Keys.Where(key => !activeOverlays.Contains(key)).ToArray())
-        {
-            try
-            {
-                DialogOverlays[stale].Close();
-            }
-            catch
-            {
-            }
-            DialogOverlays.Remove(stale);
-        }
     }
 
-    private static void CreateDialogOverlay(
-        IntPtr dialog,
-        string automationId,
-        string text,
-        HashSet<string> active,
-        bool bold = false)
+    // Gaea renders task dialogs using WPF inlines, not native TaskDialog controls.
+    // Keep the original layout, theme, focus and button actions intact.
+    private static bool TranslateTaskDialog(FrameworkElement element)
     {
-        try
+        if (Window.GetWindow(element) is not { } window || window.GetType().Name != "QTaskDialogWindow")
+            return false;
+
+        var save = window.Title is "Save terrain?" or "保存地形？";
+        if (!save && window.Title is not ("CPU Performance Warning" or "CPU 性能警告"))
+            return false;
+
+        if (element is TextBlock block)
         {
-            var root = AutomationElement.FromHandle(dialog);
-            var element = root.FindFirst(
-                TreeScope.Descendants,
-                new PropertyCondition(AutomationElement.AutomationIdProperty, automationId));
-            if (element is null)
+            var target = (save, block.Name) switch
             {
-                return;
-            }
-
-            var bounds = element.Current.BoundingRectangle;
-            if (bounds.Width < 4 || bounds.Height < 4 || double.IsInfinity(bounds.Left))
-            {
-                return;
-            }
-
-            var key = $"{dialog.ToInt64():X}:{automationId}";
-            active.Add(key);
-            if (!DialogOverlays.TryGetValue(key, out var overlay))
-            {
-                var textBlock = new TextBlock
-                {
-                    Text = text,
-                    Foreground = Brushes.Black,
-                    Background = Brushes.White,
-                    TextWrapping = TextWrapping.Wrap,
-                    FontSize = bold ? 16 : 14,
-                    FontWeight = bold ? FontWeights.Bold : FontWeights.Normal,
-                    Padding = new Thickness(0),
-                    Margin = new Thickness(0),
-                };
-                overlay = new Window
-                {
-                    WindowStyle = WindowStyle.None,
-                    ResizeMode = ResizeMode.NoResize,
-                    ShowInTaskbar = false,
-                    ShowActivated = false,
-                    Topmost = true,
-                    Background = Brushes.White,
-                    AllowsTransparency = false,
-                    IsHitTestVisible = false,
-                    Content = textBlock,
-                };
-                new WindowInteropHelper(overlay).Owner = dialog;
-                DialogOverlays[key] = overlay;
-                overlay.Show();
-            }
-
-            overlay.Left = bounds.Left;
-            overlay.Top = bounds.Top;
-            overlay.Width = bounds.Width;
-            overlay.Height = bounds.Height;
-            if (overlay.Content is TextBlock block)
-            {
-                block.Text = text;
-            }
+                (true, "MainInstructionText") => "保存地形？",
+                (true, "ContentText") => "当前地形有未保存的更改。继续前要保存吗？",
+                (false, "MainInstructionText") => "CPU 性能警告",
+                (false, "ContentText") => "Gaea 无法初始化优化的 JIT CPU 后端，已改用速度较慢的 AOT 后端。这可能会降低 CPU 计算性能，但不影响 GPU 加速。\n\n是否生成诊断日志，以便排查问题？",
+                _ => null,
+            };
+            if (target is null) return false;
+            if (block.Text != target) block.SetCurrentValue(TextBlock.TextProperty, target);
+            return true;
         }
-        catch
+        if (save && element is AccessText access)
         {
-        }
-    }
-
-    private static void SetTaskDialogElement(IntPtr window, int element, string source)
-    {
-        if (TryTranslate(source, out var translated))
-        {
-            SendMessageW(window, TaskDialogSetElementText, (IntPtr)element, translated);
-            try
+            var caption = access.Text switch
             {
-                var root = AutomationElement.FromHandle(window);
-                foreach (AutomationElement child in root.FindAll(
-                    TreeScope.Descendants,
-                    System.Windows.Automation.Condition.TrueCondition))
-                {
-                    if (string.Equals(child.Current.Name, source, StringComparison.Ordinal))
-                    {
-                        TrySetAutomationText(child, translated);
-                    }
-                }
-            }
-            catch
-            {
-            }
+                "_Yes" or "Yes" or "_是" or "是" => "保存",
+                "_No" or "No" or "_否" or "否" => "不保存",
+                "_Cancel" or "Cancel" or "取消(_C)" => "取消",
+                _ => null,
+            };
+            if (caption is not null) access.SetCurrentValue(AccessText.TextProperty, caption);
+            return true;
         }
+        return false;
     }
 
     private static void TrySetAutomationText(AutomationElement element, string text)
@@ -564,6 +385,8 @@ internal static partial class Gaea3Localization
 
     private static void TranslateElement(DependencyObject element)
     {
+        if (element is FrameworkElement { Name: "Browser" } browser) TranslateMigrationReport(browser);
+
         switch (element)
         {
             case Window window:
@@ -573,11 +396,12 @@ internal static partial class Gaea3Localization
                 }
                 break;
             case TextBlock textBlock:
+                if (textBlock.Name is "MainInstructionText" or "ContentText" && TranslateTaskDialog(textBlock)) break;
                 if (textBlock.Name != "txbFileName" || string.Equals(textBlock.Text, "Untitled", StringComparison.Ordinal))
                     TranslateTextBlock(textBlock);
                 break;
             case AccessText accessText:
-                TranslateAccessText(accessText);
+                if (!TranslateTaskDialog(accessText)) TranslateAccessText(accessText);
                 break;
             case Label label when label.Content is string:
                 TranslateContentControl(label);
@@ -606,6 +430,17 @@ internal static partial class Gaea3Localization
     private static void TranslateTextBlock(TextBlock control)
     {
         if (TranslateNodeTitle(control)) return;
+        // The two-line preview warning uses inlines and exposes an empty Text property.
+        if (control.Parent is Border { Name: "DescendantAlert" } && string.IsNullOrEmpty(control.Text))
+        {
+            var warning = new TextRange(control.ContentStart, control.ContentEnd).Text;
+            if (warning.Contains("LOCKED", StringComparison.Ordinal) &&
+                UiTranslations.TryGetValue("This node is not a descendant of the LOCKED node.\nChanges will not show in the current preview.", out var message))
+            {
+                control.SetCurrentValue(TextBlock.TextProperty, message);
+                return;
+            }
+        }
         if (TryTranslate(control.Text, out var target))
         {
             control.SetCurrentValue(TextBlock.TextProperty, target);

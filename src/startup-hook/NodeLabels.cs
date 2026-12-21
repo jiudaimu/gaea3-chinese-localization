@@ -19,6 +19,22 @@ internal static partial class Gaea3Localization
         return names;
     });
     private static Dictionary<string, string> NodeNames => Names.Value;
+    // A migrated graph can keep its old default name even after the node type changes.
+    // Keep legacy labels out of the list of nodes available for creation.
+    private static readonly Dictionary<string, (string Type, string Label)> LegacyLabels = new(StringComparer.Ordinal)
+    {
+        ["SatMap"] = ("Colorize", "卫星贴图（SatMap）"),
+        ["RadialGradient"] = ("Gradient", "径向渐变（RadialGradient）"),
+        ["Thermal2"] = ("Thermal", "热侵蚀（Thermal2）"),
+    };
+
+    private static object? BuildTreeNode(FrameworkElement row)
+    {
+        // TVINode.Node points at the graph visual; its DataContext holds the model.
+        var visual = Property(row, "Node") as FrameworkElement;
+        return visual?.DataContext;
+    }
+
     private static readonly Brush Secondary = CreateSecondaryBrush();
     private static Brush CreateSecondaryBrush()
     {
@@ -53,11 +69,13 @@ internal static partial class Gaea3Localization
     private static bool TranslateNodeTitle(TextBlock text)
     {
         string? id = null;
+        object? instance = null;
         double width = double.PositiveInfinity;
         bool graph = text.Name is "PART_MainContent" or "PART_Name2";
         if (graph && text.DataContext != null)
         {
-            id = text.DataContext.GetType().Name;
+            instance = text.DataContext;
+            id = instance.GetType().Name;
             if (text.Name == "PART_MainContent") width = 155;
         }
         else if (text.Name == "mnuText" && Ancestor(text,"MenuItem")?.Name == "mnuFamily")
@@ -91,18 +109,36 @@ internal static partial class Gaea3Localization
                 width = Math.Max(50, grid.ActualWidth / Math.Max(1,grid.Columns) - 14);
             }
             else if (presenter.Name == "PART_Header" && Ancestor(text,"TVINode") is { } row)
-                id = Property(row,"Node")?.GetType().Name;
+            {
+                instance = BuildTreeNode(row);
+                id = instance?.GetType().Name;
+            }
             else return false;
         }
         else return false;
 
-        if (id == null || !NodeNames.TryGetValue(id, out var label)) return true;
-        // A user can rename Mountain to e.g. "Blur". Never translate that as a Blur node.
-        if (text.Text != id && text.Text.ReplaceLineEndings("") != label &&
-            !(text.Name == "mnuText" && text.Text is "Flow (FlowMap)" or "Math (MathX)") &&
-            (id, text.Text) is not (("FlowMap","Flow") or ("MathX","Math"))) return true;
+        if (id == null) return true;
+        // After a rename the rendered runs may still contain the old bilingual label.
+        // Always take the instance name from the model, never write back to it.
+        var source = Property(instance, "Name") as string ?? text.Text;
+        if (instance != null && source != id && (id, source) is not (("FlowMap","Flow") or ("MathX","Math")))
+        {
+            if (LegacyLabels.TryGetValue(source, out var legacy) && legacy.Type == id)
+                id = source;
+            else
+            {
+                if (text.Text != source) text.SetCurrentValue(TextBlock.TextProperty, source);
+                return true;
+            }
+        }
+        if (!NodeNames.TryGetValue(id, out var label) && LegacyLabels.TryGetValue(id, out var old))
+            label = old.Label;
+        if (label == null) return true;
+        var current = text.Text.ReplaceLineEndings("");
+        if (instance == null && text.Text != id && current != label &&
+            !(text.Name == "mnuText" && text.Text is "Flow (FlowMap)" or "Math (MathX)")) return true;
         if (text.MaxWidth != width) text.MaxWidth = width;
-        if (text.Inlines.Count >= 2 &&
+        if (current == label && text.Inlines.Count >= 2 &&
             LayoutWidths.TryGetValue(text, out var previous) && previous.Value == width) return true;
         LayoutWidths.GetOrCreateValue(text).Value = width;
         var split = label.LastIndexOf('（');

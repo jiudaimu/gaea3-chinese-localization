@@ -1,9 +1,9 @@
 {
-  "zip": "9541710149CE05A56F2B6409806430818D52BD93B3172F248E9B7DEE9E4ADCB4",
-  "packageVersion": "1.1.6",
+  "zip": "C8CCBE6FD7F843D6FD529A988C6C4E61E85CDBA2A7AB1D281A8D1005BE5F9EF9",
+  "packageVersion": "1.1.7",
   "gaeaVersion": "3.0.0.3000",
-  "packageName": "Gaea-3.0.0.3000-zh-CN-v1.1.6",
-  "checkedAt": "2026-12-21T19:46:19.0927540+08:00",
+  "packageName": "Gaea-3.0.0.3000-zh-CN-v1.1.7",
+  "checkedAt": "2026-12-21T21:50:16.1102934+08:00",
   "originalGuide": "F542E47C0689C2B3DD1ABC3F647ADCB1E7EA986D900A5F031CC22DADFA87E5FD",
   "passed": [
     "archive-privacy",

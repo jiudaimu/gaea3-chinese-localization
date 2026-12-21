@@ -1,8 +1,8 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     [string]$Root = '',
     [ValidatePattern('^\d+\.\d+\.\d+$')]
-    [string]$LocalizationVersion = '1.1.6',
+    [string]$LocalizationVersion = '1.1.7',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$GaeaVersion = '3.0.0.3000',
     [switch]$Build
@@ -141,6 +141,12 @@ Gaea 原版版本：$GaeaVersion
 ## 双语节点
 
 节点以“中文（英文原名）”显示，长名称会自动换行。在节点图按 Tab，输入“侵蚀”或“ero”即可搜索。已自定义的节点名保持原样。
+
+## 迁移与保存
+
+打开旧版本的地形后，可在“项目 → 显示迁移报告”中查看变更。输入“合并”或“Combine”都可以查找合并节点；数字编号、端口名和 JSON 保留原文。
+
+如果属性栏提示节点不在锁定节点的下游，当前预览不会显示这里的更改。可先解除预览锁定再查看。关闭有更改的地形时，选择“保存”“不保存”或“取消”。
 
 ## 兼容性
 
