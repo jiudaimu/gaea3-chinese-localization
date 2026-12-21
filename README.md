@@ -4,11 +4,11 @@
 
 **按中文找节点，按英文对照教程。**
 
-[![下载 v1.1.7](https://img.shields.io/badge/下载-v1.1.7-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.7/Gaea-3.0.0.3000-zh-CN-v1.1.7.zip)
+[![下载 v1.1.8](https://img.shields.io/badge/下载-v1.1.8-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.8/Gaea-3.0.0.3000-zh-CN-v1.1.8.zip)
 [![兼容版本](https://img.shields.io/badge/Gaea-3.0.0.3000-25343d?style=flat-square)](#兼容性与安全边界)
 [![自动检查](https://img.shields.io/github/actions/workflow/status/jiudaimu/gaea3-chinese-localization/validate.yml?branch=main&style=flat-square&label=自动检查)](https://github.com/jiudaimu/gaea3-chinese-localization/actions)
 
-[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.7) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
+[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.8) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
 
 <img src="docs/screenshots/node-mountain.png" width="345" alt="节点图中的山体（Mountain），输入和输出端口保留中文">
 
@@ -37,7 +37,7 @@
 
 词典覆盖 176 个文档节点。上面的六张[节点实机截图](docs/截图来源.md)来自 v1.1.6，实际可用节点由 Gaea 版本和授权决定。
 
-## v1.1.7 实机效果
+## v1.1.8 实机效果
 
 「执行构建」下方的节点树也能中英对照。旧版地形中的「卫星贴图（SatMap）」保留原名，自己修改过的节点名称按原样显示。
 
@@ -65,11 +65,11 @@
 ## 安装
 
 1. 确认使用 **Gaea 3.0.0.3000**，关闭 Gaea 和相关构建任务。
-2. [下载 v1.1.7 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.7/Gaea-3.0.0.3000-zh-CN-v1.1.7.zip) 并解压。升级旧版也可使用此包。
+2. [下载 v1.1.8 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.8/Gaea-3.0.0.3000-zh-CN-v1.1.8.zip) 并解压。升级旧版也可使用此包。
 3. 以管理员身份运行 `安装或修复中文.cmd`，从 **Gaea 3（中文）** 快捷方式启动。
 4. 使用 **Gaea 3 中文帮助** 查看指南。需要检查安装或切回英文时，分别运行 `检查安装.cmd` 或 `恢复英文.cmd`。
 
-[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.7.txt) · [测试记录](docs/evidence/v1.1.7-regression.json)
+[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.8.txt) · [测试记录](docs/evidence/v1.1.8-regression.json)
 
 
 ## 兼容性与安全边界

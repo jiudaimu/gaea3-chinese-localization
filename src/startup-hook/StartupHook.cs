@@ -688,6 +688,26 @@ internal static partial class Gaea3Localization
     {
         target = string.Empty;
 
+        var outputSize = Regex.Match(
+            source.Trim(),
+            @"^Output\s+size\s+will\s+be:\s*(?<size>.+)$",
+            RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+        if (outputSize.Success)
+        {
+            target = $"输出尺寸将为：{outputSize.Groups["size"].Value.Trim()}";
+            return true;
+        }
+
+        var treeCount = Regex.Match(
+            source.Trim(),
+            @"^(?<count>[\d,]+)\s+trees\s+at\s+every\s+resolution\.$",
+            RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+        if (treeCount.Success)
+        {
+            target = $"每个分辨率下有 {treeCount.Groups["count"].Value} 棵树。";
+            return true;
+        }
+
         // Node hover cards are assembled at runtime. They may contain both the
         // summary fields and one or more dynamic validation/error lines.
         var normalized = source.Replace("\r\n", "\n", StringComparison.Ordinal).Replace('\r', '\n');

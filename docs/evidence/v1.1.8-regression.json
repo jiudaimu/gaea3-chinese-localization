@@ -1,0 +1,47 @@
+{
+  "packageVersion": "1.1.8",
+  "gaeaVersion": "3.0.0.3000",
+  "edition": "Community",
+  "zip": "54DB675FCE6E984345E1729567EB15A1BB8EA0E18B4EA6CF94DA82DEC4309F3A",
+  "hookSha256": "1A6EF3B20A47636C15DB1A39DDD35CC0C32322D8F60DB354753E1C7FBD6BF2C6",
+  "documentedNodes": 176,
+  "guideTitles": 78,
+  "source": "Gaea 2 自带示例 Realistic Mountain.terrain",
+  "migrationReport": {
+    "Combine": 2,
+    "Precipitation": 2,
+    "Texture": 1,
+    "added": 6,
+    "all": 12,
+    "attention": 1,
+    "clear": 12,
+    "dummy": 0,
+    "empty": "没有匹配项，请尝试其他关键词或筛选条件。",
+    "link699": 1,
+    "overflow": 0,
+    "ports": [
+      "新增输入端口“Precipitation”。",
+      "新增输入端口“Precipitation”。",
+      "新增输入端口“Texture”。",
+      "新增输入端口“Height”。",
+      "新增输入端口“Custom”。",
+      "新增输出端口“Boundary”。"
+    ],
+    "removed": 0,
+    "source": "Realistic Mountain.terrain",
+    "success": 1,
+    "xyzxyzxyz": 0,
+    "合并": 2,
+    "合并 #699": 1
+  },
+  "uiChecks": [
+    "迁移报告：自带示例有 12 条变更，其中 1 条需要检查。已核对标题、统计、筛选、说明、双语节点、端口名和定位链接。",
+    "构建节点树：新建山体后 15 行均显示双语。将该节点改名为 Blur，节点图和构建树均显示 Blur；恢复 Mountain 后两处均显示山体（Mountain）。",
+    "山体：锁定积雪模拟节点的预览后新建山体，属性栏的橙色提示分两行显示中文。",
+    "保存地形：原有深色对话框显示保存、不保存、取消。取消后返回编辑器，再次退出选择不保存，示例副本内容不变。",
+    "实机截图所用启动钩子和界面、节点、帮助词典与 ZIP 内文件逐一比对 SHA-256。",
+    "主界面：菜单栏、工具箱分组、状态栏、欢迎页、构建区和可见工具提示检查通过；节点英文原名、文件格式名和内部图标标识按约定保留。",
+    "节点配置页：176 个节点逐一运行可点击控件扫描；166 个节点完成点击展开，10 个节点因原生文件入口或图形库没有对应元数据而记录为探针边界。代表性的 Combine、Trees、Export、Filter、Colorize、Mesher、Wizard 点击复测无真实英文残留。"
+  ],
+  "scope": "在 Gaea 3 隔离副本中测试。可点击扫描不写入用户项目；文件浏览器、文本编辑器和缺少运行时元数据的节点按边界记录。未更改快捷方式和文件关联。"
+}

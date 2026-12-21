@@ -2,7 +2,7 @@
 param(
     [string]$Root = '',
     [ValidatePattern('^\d+\.\d+\.\d+$')]
-    [string]$LocalizationVersion = '1.1.7',
+    [string]$LocalizationVersion = '1.1.8',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$GaeaVersion = '3.0.0.3000',
     [switch]$Build
@@ -121,7 +121,7 @@ foreach ($entry in $sourceManifest.files.PSObject.Properties) {
 }
 $files | ConvertTo-Json -Depth 4 | Set-Content (Join-Path $package 'files.json') -Encoding UTF8
 
-@"
+$usage = @"
 # Gaea 3 简体中文维护包 v$LocalizationVersion（非官方）
 
 本包仅提供 Gaea $GaeaVersion 的中文界面映射和启动器，不包含 Gaea 原版程序、许可证或破解内容。
@@ -157,9 +157,10 @@ Gaea 原版版本：$GaeaVersion
 ## 声明
 
 本项目是社区制作的非官方本地化补充，与 QuadSpinner 无隶属关系。使用者必须自行拥有合法的 Gaea 安装。
-"@ | Set-Content (Join-Path $package '使用说明.md') -Encoding UTF8
+"@
+$usage | Set-Content (Join-Path $package '使用说明.md') -Encoding UTF8
 
-@"
+$notice = @"
 # NOTICE
 
 本包是 Gaea $GaeaVersion、汉化包 v$LocalizationVersion 的非官方简体中文维护包，仅用于中文本地化。
@@ -169,18 +170,20 @@ Gaea 原版版本：$GaeaVersion
 - 品牌名、节点 ID、文件路径、扩展名、API 名称和错误代码可能保留英文。
 - 中文文档仅供参考；涉及许可证、法律和技术支持时，以原版英文内容为准。
 - 本包与 QuadSpinner 无隶属关系。
-"@ | Set-Content (Join-Path $package 'NOTICE.md') -Encoding UTF8
+"@
+$notice | Set-Content (Join-Path $package 'NOTICE.md') -Encoding UTF8
 
 foreach ($item in @(
         @{ Name = '安装或修复中文.cmd'; Mode = 'Chinese' },
         @{ Name = '检查安装.cmd'; Mode = 'Check' },
         @{ Name = '恢复英文.cmd'; Mode = 'English' }
     )) {
-    @"
+    $launcherScript = @"
 @echo off
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Manage-Gaea3Localization.ps1" -Mode $($item.Mode)
 pause
-"@ | Set-Content (Join-Path $package $item.Name) -Encoding ASCII
+"@
+    $launcherScript | Set-Content (Join-Path $package $item.Name) -Encoding ASCII
 }
 Copy-Item (Join-Path $PSScriptRoot 'Manage-Gaea3Localization.ps1') (Join-Path $package 'Manage-Gaea3Localization.ps1') -Force
 Copy-Item (Join-Path $Root 'LICENSE') $package -Force
