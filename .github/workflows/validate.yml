@@ -57,10 +57,14 @@ jobs:
             }
           }
 
+      - name: Verify runtime translations
+        shell: pwsh
+        run: ./src/tools/Test-UiTranslations.ps1
+
       - name: Verify release hash
         shell: pwsh
         run: |
-          $manifest = Get-Content -LiteralPath 'release/SHA256SUMS-v1.1.7.txt' -Raw -Encoding UTF8
+          $manifest = Get-Content -LiteralPath 'release/SHA256SUMS-v1.1.9.txt' -Raw -Encoding UTF8
           $expected, $name = $manifest.Trim() -split '\s+'
           $receipt = Get-Content docs/evidence/package-test.json -Raw | ConvertFrom-Json
           if ($expected -notmatch '^[0-9a-f]{64}$' -or $expected -ne $receipt.zip -or $name -cne "$($receipt.packageName).zip") {

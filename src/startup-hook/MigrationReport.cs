@@ -85,6 +85,9 @@ internal static partial class Gaea3Localization
           if (heading !== 'Migration report') return false;
           const phrases = {{JsonSerializer.Serialize(phrases)}};
           const names = {{JsonSerializer.Serialize(names)}};
+          const ports = {{JsonSerializer.Serialize(new[] { "In", "Out", "Input2", "Guide", "Base", "Reference",
+            "Precipitation", "Texture", "Height", "Custom", "Boundary", "WaterDepth", "Mask", "Color",
+            "Flow", "Depth", "Slope", "Normal", "SnowMap", "MeltMap" }.ToDictionary(key => key, TranslatePort))}};
           const properties = { Mechanism: '机制', Mode: '模式', Strata: '地层', Type: '类型',
                                LibraryItem: '库项目', Rough: '粗糙度', CLUT: '颜色查找表', Style: '样式' };
           const lookup = (map, key) => Object.hasOwn(map, key) ? map[key] : key;
@@ -111,7 +114,7 @@ internal static partial class Gaea3Localization
               if (action === '属性已更新' && /^\w+(, \w+)*$/.test(key))
                 return key.split(', ').map(p => lookup(properties, p)).join('、');
               const port = key.match(/^(Added new|Removed) (In|Out) port '(.+)'\.$/);
-              if (port) return `${port[1] === 'Removed' ? '移除' : '新增'}${port[2] === 'In' ? '输入' : '输出'}端口“${port[3]}”。`;
+              if (port) return `${port[1] === 'Removed' ? '移除' : '新增'}${port[2] === 'In' ? '输入' : '输出'}端口“${lookup(ports, port[3])}”。`;
               return lookup(phrases, key);
             });
           }

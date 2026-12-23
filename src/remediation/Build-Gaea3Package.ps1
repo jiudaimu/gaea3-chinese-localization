@@ -2,7 +2,7 @@
 param(
     [string]$Root = '',
     [ValidatePattern('^\d+\.\d+\.\d+$')]
-    [string]$LocalizationVersion = '1.1.8',
+    [string]$LocalizationVersion = '1.1.9',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$GaeaVersion = '3.0.0.3000',
     [switch]$Build
@@ -144,7 +144,7 @@ Gaea 原版版本：$GaeaVersion
 
 ## 迁移与保存
 
-打开旧版本的地形后，可在“项目 → 显示迁移报告”中查看变更。输入“合并”或“Combine”都可以查找合并节点；数字编号、端口名和 JSON 保留原文。
+打开旧版本的地形后，可在“项目 → 显示迁移报告”中查看变更。输入“合并”或“Combine”都可以查找合并节点；常见端口说明已翻译，仍可按英文搜索。数字编号和 JSON 保留原文。
 
 如果属性栏提示节点不在锁定节点的下游，当前预览不会显示这里的更改。可先解除预览锁定再查看。关闭有更改的地形时，选择“保存”“不保存”或“取消”。
 

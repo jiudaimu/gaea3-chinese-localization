@@ -4,6 +4,7 @@ using System.Runtime.CompilerServices;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
+using System.Windows.Data;
 using System.Windows.Documents;
 using System.Windows.Media;
 using System.Windows.Threading;
@@ -68,6 +69,18 @@ internal static partial class Gaea3Localization
 
     private static bool TranslateNodeTitle(TextBlock text)
     {
+        // Shortcodes such as "ao" and "min" are input, even when they match a dictionary key.
+        if (text.DataContext?.GetType().Name == "ShortcodeRow")
+        {
+            var column = BindingOperations.GetBinding(text, TextBlock.TextProperty)?.Path?.Path;
+            if (column is "DefaultCode" or "Code") return true;
+            if (column == "Name" && Property(text.DataContext, "Name") is string original &&
+                NodeNames.TryGetValue(original, out var bilingual))
+            {
+                if (text.Text != bilingual) text.SetCurrentValue(TextBlock.TextProperty, bilingual);
+                return true;
+            }
+        }
         string? id = null;
         object? instance = null;
         double width = double.PositiveInfinity;

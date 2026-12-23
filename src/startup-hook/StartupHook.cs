@@ -80,6 +80,10 @@ internal static partial class Gaea3Localization
             FrameworkElement.ToolTipOpeningEvent,
             new ToolTipEventHandler(OnToolTipOpening),
             true);
+        EventManager.RegisterClassHandler(typeof(MenuItem), MenuItem.SubmenuOpenedEvent,
+            new RoutedEventHandler(OnMenuOpened), true);
+        EventManager.RegisterClassHandler(typeof(ContextMenu), ContextMenu.OpenedEvent,
+            new RoutedEventHandler(OnMenuOpened), true);
         EventManager.RegisterClassHandler(
             typeof(TextBox),
             TextBox.TextChangedEvent,
@@ -92,6 +96,25 @@ internal static partial class Gaea3Localization
             $"nodes={Nodes.Nodes.Count}{Environment.NewLine}" +
             $"terms={Nodes.Terms.Count + Help.Terms.Count}{Environment.NewLine}" +
             $"helpDescriptions={Help.Descriptions.Count}");
+    }
+
+    private static void OnMenuOpened(object sender, RoutedEventArgs args)
+    {
+        if (sender is not ItemsControl menu || sender != args.OriginalSource) return;
+        // Submenus live in separate presentation sources. Commands can populate
+        // their headers after Loaded, including when a menu is opened again.
+        menu.Dispatcher.InvokeAsync(() =>
+        {
+            try
+            {
+                if (menu is MenuItem { IsSubmenuOpen: false } or ContextMenu { IsOpen: false }) return;
+                var seen = new HashSet<DependencyObject>(ReferenceEqualityComparer.Instance);
+                for (var i = 0; i < menu.Items.Count; i++)
+                    if (menu.ItemContainerGenerator.ContainerFromIndex(i) is MenuItem item && item.IsLoaded)
+                        TranslateTree(item, seen);
+            }
+            catch (Exception error) { WriteLog("menu-error.txt", error.GetType().Name); }
+        }, DispatcherPriority.Loaded);
     }
 
     private static void OnLoaded(object sender, RoutedEventArgs args)
@@ -107,11 +130,38 @@ internal static partial class Gaea3Localization
             TranslateElement(element);
             TranslateToolTip(element);
             ObserveToolTip(element);
+            // Templates and data bindings may replace the initial string in their own Loaded handlers.
+            if (element is TextBlock or AccessText or MenuItem)
+                QueueLabelRefresh(element);
         }
         catch (Exception error)
         {
             WriteLog("control-error.txt", error.GetType().Name);
         }
+    }
+
+    [ThreadStatic] private static HashSet<FrameworkElement>? PendingLabels;
+
+    private static void QueueLabelRefresh(FrameworkElement label)
+    {
+        if (PendingLabels != null)
+        {
+            PendingLabels.Add(label);
+            return;
+        }
+        PendingLabels = new() { label };
+        label.Dispatcher.InvokeAsync(() =>
+        {
+            var labels = PendingLabels;
+            PendingLabels = null;
+            if (labels == null) return;
+            foreach (var item in labels)
+            {
+                if (!item.IsLoaded) continue;
+                try { TranslateElement(item); }
+                catch (Exception error) { WriteLog("label-error.txt", error.GetType().Name); }
+            }
+        }, DispatcherPriority.Loaded);
     }
 
     private static void OnToolTipOpening(object sender, ToolTipEventArgs args)
@@ -445,6 +495,13 @@ internal static partial class Gaea3Localization
         {
             control.SetCurrentValue(TextBlock.TextProperty, target);
         }
+        else if (string.IsNullOrEmpty(control.Text) && control.Inlines.Count > 0)
+        {
+            // Formatted instruction panels have separate Run elements, not visual children.
+            foreach (var run in control.Inlines.OfType<Run>().ToArray())
+                if (!System.Windows.Data.BindingOperations.IsDataBound(run, Run.TextProperty))
+                    TranslateRun(run);
+        }
         else
         {
             RecordVisible(control, nameof(TextBlock.Text), control.Text);
@@ -513,6 +570,13 @@ internal static partial class Gaea3Localization
     private static void TranslateHeaderedItemsControl(HeaderedItemsControl control)
     {
         if (control.GetType().Name == "TVINode") return;
+        if (control is MenuItem menu && menu.DataContext?.GetType().Name == "NodeMetadata" &&
+            menu.Header is string name && NodeNames.TryGetValue(name, out var label))
+        {
+            menu.SetCurrentValue(HeaderedItemsControl.HeaderProperty, label);
+            menu.MinWidth = Math.Max(menu.MinWidth, 300);
+            return;
+        }
         if (control.Header is string source && TryTranslate(source, out var target))
         {
             control.SetCurrentValue(HeaderedItemsControl.HeaderProperty, target);
@@ -538,6 +602,10 @@ internal static partial class Gaea3Localization
                  TryTranslate(text, out var contentTarget))
         {
             content.SetCurrentValue(ContentControl.ContentProperty, contentTarget);
+        }
+        else if (element.ToolTip is ToolTip { Content: TextBlock card })
+        {
+            TranslateTextBlock(card);
         }
         else if (element.ToolTip is ToolTip toolTip)
         {
@@ -610,6 +678,11 @@ internal static partial class Gaea3Localization
         target = string.Empty;
         var trimmed = source.Trim();
         if (source.Length < 2 || trimmed.Length < 2) return false;
+        if (source.Contains('\r') && UiTranslations.TryGetValue(source.ReplaceLineEndings("\n"), out var multiline))
+        {
+            target = multiline;
+            return source != target;
+        }
         if (trimmed.Length != source.Length && TryTranslateAtomic(trimmed, out var body))
         {
             target = source.Replace(trimmed, body, StringComparison.Ordinal);
@@ -617,7 +690,8 @@ internal static partial class Gaea3Localization
         }
         // Command tooltips are composed after loading, from a title and a separate description.
         var colon = source.IndexOf(':');
-        if (colon > 1 && UiTranslations.TryGetValue(source[..colon], out var caption))
+        if (colon > 1 && !source.Contains('\n') && !source.Contains('\r') &&
+            UiTranslations.TryGetValue(source[..colon], out var caption))
         {
             var detail = source[(colon + 1)..].Trim();
             if (detail.Length == 0 || char.IsDigit(detail[0]) || UiTranslations.ContainsKey(detail))
@@ -662,7 +736,9 @@ internal static partial class Gaea3Localization
             return target != source;
         }
 
-        if (source.Contains(" (", StringComparison.Ordinal) && source.EndsWith(')'))
+        if (source.Contains(" (", StringComparison.Ordinal) && source.EndsWith(')') &&
+            !source.EndsWith(" (Required)", StringComparison.Ordinal) &&
+            !source.EndsWith(" (Optional)", StringComparison.Ordinal))
         {
             var marker = source.LastIndexOf(" (", StringComparison.Ordinal);
             var name = source[..marker];
@@ -687,6 +763,70 @@ internal static partial class Gaea3Localization
     private static bool TryTranslateDynamic(string source, out string target)
     {
         target = string.Empty;
+        var text = source.Trim();
+        if (text.StartsWith("Monitor ", StringComparison.Ordinal))
+        {
+            var monitor = Regex.Match(text, @"^Monitor (\d+)( \(Primary\))?$");
+            if (monitor.Success)
+            {
+                target = "显示器 " + monitor.Groups[1].Value + (monitor.Groups[2].Success ? "（主显示器）" : "");
+                return true;
+            }
+        }
+        if (text.StartsWith("Current region: ", StringComparison.Ordinal))
+        {
+            var region = text["Current region: ".Length..];
+            target = "当前区域：" + (region == "Whole Terrain" ? "整个地形" : region);
+            return true;
+        }
+        if (text.Contains(" | V: ", StringComparison.Ordinal) && text.Contains(" | F: ", StringComparison.Ordinal))
+        {
+            target = source.Replace("Quads", "四边形").Replace("Tris", "三角形")
+                .Replace("Base: ", "基础网格：").Replace(" | V: ", " | 顶点：")
+                .Replace(" | F: ", " | 面：").Replace(" | Tiles: ", " | 分块：")
+                .Replace("UV origin: ", "UV 原点：").Replace("BottomLeft", "左下角")
+                .Replace("TopLeft", "左上角").Replace("BottomRight", "右下角").Replace("TopRight", "右上角")
+                .Replace(" (format conversion by MeshPort).", "（由 MeshPort 转换格式）。");
+            return true;
+        }
+        if (text.StartsWith("Gaea 3.0 (3000) ", StringComparison.Ordinal) && !text.Contains(" - ", StringComparison.Ordinal)
+            && UiTranslations.TryGetValue(text["Gaea 3.0 (3000) ".Length..], out var edition))
+        {
+            target = "Gaea 3.0 (3000) " + edition;
+            return target != source;
+        }
+        if (text.StartsWith("Bake Selected (", StringComparison.OrdinalIgnoreCase))
+        {
+            var bake = Regex.Match(text, @"^Bake Selected \(([\d,]+) nodes?(?:, ([\d.,]+ [KMGT]?B))?\)$", RegexOptions.IgnoreCase);
+            if (bake.Success)
+            {
+                var memory = bake.Groups[2].Success ? $"，{bake.Groups[2].Value}" : "";
+                target = $"烘焙所选节点（{bake.Groups[1].Value} 个节点{memory}）";
+                return true;
+            }
+        }
+        if (text.StartsWith("Go to ", StringComparison.Ordinal) && text.EndsWith(" (Underlay / Height Reference)", StringComparison.Ordinal))
+        {
+            var name = text[6..^" (Underlay / Height Reference)".Length];
+            target = $"转到{TranslateNodeLabel(name)}（底图／高度参考）";
+            return true;
+        }
+        if (text.EndsWith(" (Required)", StringComparison.Ordinal) || text.EndsWith(" (Optional)", StringComparison.Ordinal))
+        {
+            var marker = text.LastIndexOf(" (", StringComparison.Ordinal);
+            target = TranslatePort(text[..marker]) + (text[marker + 2] == 'R' ? "（必需）" : "（可选）");
+            return true;
+        }
+        if (text.Contains("-bit (.", StringComparison.Ordinal))
+        {
+            var format = Regex.Match(text, @"^([A-Za-z0-9 ]+) (\d+)-bit (\(\.[a-zA-Z0-9]+\))$");
+            if (format.Success)
+            {
+                var label = format.Groups[1].Value;
+                target = $"{UiTranslations.GetValueOrDefault(label, label)} {format.Groups[2].Value} 位 {format.Groups[3].Value}";
+                return true;
+            }
+        }
 
         var outputSize = Regex.Match(
             source.Trim(),
@@ -727,21 +867,10 @@ internal static partial class Gaea3Localization
             var tail = inlineSummary.Groups["tail"].Value.Trim();
             if (tail.Length > 0)
             {
-                var port = Regex.Match(
-                    tail,
-                    @"^(?:The\s+port\s+(?<port>[^.]+)\s+is\s+required\s+and\s+is|Required port \[(?<port>[^\]]+)\])\s+not\s+connected\.?$",
-                    RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
-                if (port.Success)
+                foreach (var warning in tail.Split('\n', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries))
                 {
                     translatedSummary = translatedSummary
-                        .Append($"端口 {port.Groups["port"].Value.Trim()} 为必需项，但尚未连接。")
-                        .ToArray();
-                }
-                else
-                {
-                    var tailChanged = false;
-                    translatedSummary = translatedSummary
-                        .Append(TranslateRuntimeLine(tail, ref tailChanged))
+                        .Append(TryTranslateAtomic(warning, out var result) ? result : warning)
                         .ToArray();
                 }
             }
@@ -778,17 +907,22 @@ internal static partial class Gaea3Localization
                 continue;
             }
 
-            match = Regex.Match(line, @"^\s*State\s*:\s*(?<value>.*?)\s*$",
+            match = Regex.Match(line, @"^\s*(?:(?:State|Status)\s*:|状态(?:：|\s))\s*(?<value>.*?)\s*$",
                 RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
             if (match.Success)
             {
-                translatedLines[index] = $"状态：{TranslateStatusLabel(match.Groups["value"].Value.Trim())}";
+                var status = match.Groups["value"].Value.Trim();
+                if (status.StartsWith("Error ", StringComparison.Ordinal) &&
+                    TryTranslateAtomic(status[6..], out var detail))
+                    translatedLines[index] = $"状态：错误。{detail}";
+                else
+                    translatedLines[index] = $"状态：{TranslateStatusLabel(status)}";
                 recognizedSummary = true;
                 changed = true;
                 continue;
             }
 
-            match = Regex.Match(line, @"^\s*Build\s+Time\s*:\s*(?<value>.*?)\s*$",
+            match = Regex.Match(line, @"^\s*(?:Build\s+Time\s*:|构建用时：)\s*(?<value>.*?)\s*$",
                 RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
             if (match.Success)
             {
@@ -800,15 +934,22 @@ internal static partial class Gaea3Localization
 
             match = Regex.Match(
                 line,
-                @"^\s*The port (?<port>[^.]+) is required and is not connected\.?\s*$",
+                @"^\s*(?:The port (?<port>[^.]+) is required and is|Required port \[(?<port>[^\]]+)\]) not connected\.?\s*$",
                 RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
             if (match.Success)
             {
-                translatedLines[index] = $"端口 {match.Groups["port"].Value.Trim()} 为必需项，但尚未连接。";
+                translatedLines[index] = $"必需端口“{TranslatePort(match.Groups["port"].Value)}”尚未连接。";
                 changed = true;
                 continue;
             }
 
+            if (recognizedSummary && UiTranslations.TryGetValue(line.Trim(), out var message) &&
+                !string.Equals(message, line.Trim(), StringComparison.Ordinal))
+            {
+                translatedLines[index] = message;
+                changed = true;
+                continue;
+            }
             translatedLines[index] = TranslateRuntimeLine(line, ref changed);
         }
 
@@ -844,18 +985,15 @@ internal static partial class Gaea3Localization
             return true;
         }
 
-        var statusLine = Regex.Match(
-            source,
-            @"^(?<prefix>.*?)(?:Status:\s*)?(?<status>Built|Error|Preview Locked)(?<suffix>.*)$",
-            RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
-        if (statusLine.Success && !string.Equals(statusLine.Groups["status"].Value, source, StringComparison.OrdinalIgnoreCase))
-        {
-            var translatedStatus = TranslateStatusLabel(statusLine.Groups["status"].Value);
-            target = statusLine.Groups["prefix"].Value + translatedStatus + statusLine.Groups["suffix"].Value;
-            return target != source;
-        }
-
         return false;
+    }
+
+    private static string TranslatePort(string name)
+    {
+        var key = name.Trim();
+        if (key == "Guide") return "引导";
+        return UiTranslations.GetValueOrDefault(key) ?? Help.Terms.GetValueOrDefault(key)
+            ?? Nodes.Terms.GetValueOrDefault(key) ?? key;
     }
 
     private static string TranslateNodeLabel(string value)
