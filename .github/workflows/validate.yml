@@ -68,7 +68,7 @@ jobs:
       - name: Verify release hash
         shell: pwsh
         run: |
-          $manifest = Get-Content -LiteralPath 'release/SHA256SUMS-v1.1.11.txt' -Raw -Encoding UTF8
+          $manifest = Get-Content -LiteralPath 'release/SHA256SUMS-v1.1.12.txt' -Raw -Encoding UTF8
           $expected, $name = $manifest.Trim() -split '\s+'
           $receipt = Get-Content docs/evidence/package-test.json -Raw | ConvertFrom-Json
           if ($expected -notmatch '^[0-9a-f]{64}$' -or $expected -ne $receipt.zip -or $name -cne "$($receipt.packageName).zip") {
