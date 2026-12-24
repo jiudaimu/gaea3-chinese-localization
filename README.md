@@ -4,11 +4,11 @@
 
 **按中文找节点，按英文对照教程。**
 
-[![下载 v1.1.11](https://img.shields.io/badge/下载-v1.1.11-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.11/Gaea-3.0.0.3000-zh-CN-v1.1.11.zip)
+[![下载 v1.1.12](https://img.shields.io/badge/下载-v1.1.12-f0b429?style=flat-square)](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.12/Gaea-3.0.0.3000-zh-CN-v1.1.12.zip)
 [![兼容版本](https://img.shields.io/badge/Gaea-3.0.0.3000-25343d?style=flat-square)](#兼容性与安全边界)
 [![自动检查](https://img.shields.io/github/actions/workflow/status/jiudaimu/gaea3-chinese-localization/validate.yml?branch=main&style=flat-square&label=自动检查)](https://github.com/jiudaimu/gaea3-chinese-localization/actions)
 
-[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.11) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
+[版本说明与校验](https://github.com/jiudaimu/gaea3-chinese-localization/releases/tag/v1.1.12) · [安装说明](docs/使用说明.md) · [源码与构建](docs/构建说明.md)
 
 <img src="docs/screenshots/node-mountain.png" width="345" alt="节点图中的山体（Mountain），输入和输出端口保留中文">
 
@@ -37,7 +37,7 @@
 
 词典覆盖 176 个文档节点。上面的六张[节点实机截图](docs/截图来源.md)来自 v1.1.6，实际可用节点由 Gaea 版本和授权决定。
 
-## v1.1.11 实机效果
+## v1.1.12 实机效果
 
 二维视图右下角的菜单可保存图像、开关标尺与测量工具、选择蒙版配色。右侧节点属性栏的「添加修改器」菜单提供 14 个选项。下图均来自 Gaea 3.0.0.3000 社区版的独立测试副本。
 
@@ -51,7 +51,7 @@
 
 ![节点快捷码设置页](docs/screenshots/settings-shortcodes.png)
 
-[查看此次实测范围与限制](docs/evidence/v1.1.11-regression.json)
+[查看此次实测范围与限制](docs/evidence/v1.1.12-regression.json)
 
 ## 其他界面示例
 
@@ -81,11 +81,11 @@
 ## 安装
 
 1. 确认使用 **Gaea 3.0.0.3000**，关闭 Gaea 和相关构建任务。
-2. [下载 v1.1.11 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.11/Gaea-3.0.0.3000-zh-CN-v1.1.11.zip) 并解压。升级旧版也可使用此包。
+2. [下载 v1.1.12 安装包](https://github.com/jiudaimu/gaea3-chinese-localization/releases/download/v1.1.12/Gaea-3.0.0.3000-zh-CN-v1.1.12.zip) 并解压。升级旧版也可使用此包。
 3. 以管理员身份运行 `安装或修复中文.cmd`，从 **Gaea 3（中文）** 快捷方式启动。
 4. 使用 **Gaea 3 中文帮助** 查看指南。需要检查安装或切回英文时，分别运行 `检查安装.cmd` 或 `恢复英文.cmd`。
 
-[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.11.txt) · [测试记录](docs/evidence/v1.1.11-regression.json)
+[安装说明](docs/使用说明.md) · [文件校验值](release/SHA256SUMS-v1.1.12.txt) · [测试记录](docs/evidence/v1.1.12-regression.json)
 
 
 ## 兼容性与安全边界

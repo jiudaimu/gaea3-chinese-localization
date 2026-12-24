@@ -534,6 +534,17 @@ internal static partial class Gaea3Localization
 
     private static void TranslateContentControl(ContentControl control)
     {
+        // TVINode owns several bound labels that must remain tied to the node
+        // model. Its runtime state badge is different. It is rendered as a
+        // plain content string and can change after the initial tree walk, so
+        // translate that small state vocabulary before honoring the TVINode
+        // guard.
+        if (control.Content is string state && IsNodeStateLabel(state) &&
+            TryTranslate(state, out var stateTarget))
+        {
+            control.SetCurrentValue(ContentControl.ContentProperty, stateTarget);
+            return;
+        }
         if (IsLibraryButton(control) || control.GetType().Name == "TVINode") return;
         if (control.Content is string source && TryTranslate(source, out var target))
         {
@@ -547,6 +558,12 @@ internal static partial class Gaea3Localization
 
     private static void TranslateContentPresenter(ContentPresenter control)
     {
+        if (control.Content is string state && IsNodeStateLabel(state) &&
+            TryTranslate(state, out var stateTarget))
+        {
+            control.SetCurrentValue(ContentPresenter.ContentProperty, stateTarget);
+            return;
+        }
         if (control.TemplatedParent is ContentControl owner && IsLibraryButton(owner) ||
             control.Name == "PART_Header" && Ancestor(control, "TVINode") != null) return;
         if (control.Content is string source && TryTranslate(source, out var target))
@@ -558,6 +575,9 @@ internal static partial class Gaea3Localization
             RecordVisible(control, nameof(ContentPresenter.Content), text);
         }
     }
+
+    private static bool IsNodeStateLabel(string value) =>
+        value.Trim() is "LOCKED" or "Built" or "Error" or "Preview Locked";
 
     private static void TranslateHeaderedContentControl(HeaderedContentControl control)
     {

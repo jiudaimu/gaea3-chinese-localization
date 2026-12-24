@@ -1,0 +1,7 @@
+{
+  "file": "Gaea-3.0.0.3000-zh-CN-v1.1.12.zip",
+  "sha256": "0E488A17FD98EB58DBFE269A976B9F783872F3FA026E26481EB39E7118BAF085",
+  "bytes": 416138,
+  "entries": 27,
+  "source": "Build-Gaea3Package.ps1 -LocalizationVersion 1.1.12"
+}

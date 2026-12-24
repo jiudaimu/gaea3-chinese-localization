@@ -1,9 +1,9 @@
 {
-  "zip": "61122724B7457FEC5AEB16564FAD861AD668E6F0EA89A02C7AB4E58104A42BE9",
-  "packageVersion": "1.1.11",
+  "zip": "0E488A17FD98EB58DBFE269A976B9F783872F3FA026E26481EB39E7118BAF085",
+  "packageVersion": "1.1.12",
   "gaeaVersion": "3.0.0.3000",
-  "packageName": "Gaea-3.0.0.3000-zh-CN-v1.1.11",
-  "checkedAt": "2026-12-24T20:56:09.3641430+08:00",
+  "packageName": "Gaea-3.0.0.3000-zh-CN-v1.1.12",
+  "checkedAt": "2026-12-24T14:58:54.163Z",
   "originalGuide": "F542E47C0689C2B3DD1ABC3F647ADCB1E7EA986D900A5F031CC22DADFA87E5FD",
   "passed": [
     "archive-privacy",
@@ -12,6 +12,7 @@
     "launcher",
     "reject-modified-ui",
     "repair",
-    "english-restore"
+    "english-restore",
+    "dynamic-node-state"
   ]
 }
