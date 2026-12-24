@@ -2,7 +2,7 @@
 param(
     [string]$Root = '',
     [ValidatePattern('^\d+\.\d+\.\d+$')]
-    [string]$LocalizationVersion = '1.1.9',
+    [string]$LocalizationVersion = '1.1.10',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$GaeaVersion = '3.0.0.3000',
     [switch]$Build
@@ -26,11 +26,11 @@ New-Item -ItemType Directory -Path $artifacts -Force | Out-Null
 New-Item -ItemType Directory -Path $localization -Force | Out-Null
 
 if ($Build) {
-    dotnet build (Join-Path $Root 'src\startup-hook\Gaea3.Localization.StartupHook.csproj') -c Release --nologo | Out-Host
+    & dotnet build (Join-Path $Root 'src\startup-hook\Gaea3.Localization.StartupHook.csproj') -c Release --nologo --disable-build-servers
     if ($LASTEXITCODE) { throw 'StartupHook build failed' }
-    dotnet build (Join-Path $Root 'src\diagnostics\Gaea3.Diagnostics.Localization.csproj') -c Release --nologo | Out-Host
+    & dotnet build (Join-Path $Root 'src\diagnostics\Gaea3.Diagnostics.Localization.csproj') -c Release --nologo --disable-build-servers
     if ($LASTEXITCODE) { throw 'Diagnostics build failed' }
-    dotnet build (Join-Path $Root 'src\launcher\Gaea3.Chinese.csproj') -c Release --nologo | Out-Host
+    & dotnet build (Join-Path $Root 'src\launcher\Gaea3.Chinese.csproj') -c Release --nologo --disable-build-servers
     if ($LASTEXITCODE) { throw 'Launcher build failed' }
 }
 

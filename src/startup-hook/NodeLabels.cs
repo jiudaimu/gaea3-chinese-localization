@@ -67,6 +67,79 @@ internal static partial class Gaea3Localization
 
     private static void LibraryResized(object sender, SizeChangedEventArgs e) => SizeLibrary((UniformGrid)sender);
 
+    private const double GraphTitleWidth = 155;
+
+    private sealed class TitleLayoutState
+    {
+        public string Label = string.Empty;
+        public double Width;
+        public double FontSize;
+        public double EnglishSize;
+        public bool GraphTitle;
+    }
+
+    private static readonly ConditionalWeakTable<TextBlock, TitleLayoutState> TitleLayouts = new();
+
+    private static FrameworkElement? FindNodeCard(TextBlock title)
+    {
+        FrameworkElement? fallback = null;
+        for (var parent = VisualTreeHelper.GetParent(title); parent != null; parent = VisualTreeHelper.GetParent(parent))
+        {
+            if (parent is not FrameworkElement element) continue;
+            var typeName = element.GetType().Name;
+            if (typeName.Contains("Node", StringComparison.OrdinalIgnoreCase) ||
+                element.Name.Contains("Node", StringComparison.OrdinalIgnoreCase))
+                return element;
+            if (fallback == null && element is Border && element.ActualWidth >= 170 && element.ActualHeight >= 60)
+                fallback = element;
+        }
+        return fallback;
+    }
+
+    private static double FitEnglishSize(
+        string english,
+        double width,
+        double preferredSize,
+        Func<string, double, double> measure)
+    {
+        var size = Math.Max(9, preferredSize);
+        while (size > 9 && measure(english, size) > width - 6)
+            size -= 0.5;
+        return size;
+    }
+
+    private static void EnsureGraphTitleLayout(
+        TextBlock text,
+        string label,
+        double width,
+        double englishSize,
+        double chineseSize)
+    {
+        var lineHeight = Math.Max(chineseSize * 1.2, englishSize * 1.35);
+        text.VerticalAlignment = VerticalAlignment.Top;
+        text.TextWrapping = TextWrapping.NoWrap;
+        text.TextTrimming = TextTrimming.None;
+        text.Margin = new Thickness(50, 5, 25, 0);
+        text.MinHeight = lineHeight * 2 + 2;
+
+        var card = FindNodeCard(text);
+        if (card != null)
+        {
+            // Keep the two-line title above the port row when a vendor
+            // template gives a newly-created node a short fixed height.
+            var requiredHeight = lineHeight * 2 + chineseSize * 1.25 + 24;
+            if (card.MinHeight < requiredHeight)
+                card.MinHeight = requiredHeight;
+        }
+
+        var state = TitleLayouts.GetOrCreateValue(text);
+        state.Label = label;
+        state.Width = width;
+        state.FontSize = chineseSize;
+        state.EnglishSize = englishSize;
+        state.GraphTitle = true;
+    }
+
     private static bool TranslateNodeTitle(TextBlock text)
     {
         // Shortcodes such as "ao" and "min" are input, even when they match a dictionary key.
@@ -89,7 +162,7 @@ internal static partial class Gaea3Localization
         {
             instance = text.DataContext;
             id = instance.GetType().Name;
-            if (text.Name == "PART_MainContent") width = 155;
+            if (text.Name == "PART_MainContent") width = GraphTitleWidth;
         }
         else if (text.Name == "mnuText" && Ancestor(text,"MenuItem")?.Name == "mnuFamily")
         {
@@ -151,24 +224,43 @@ internal static partial class Gaea3Localization
         if (instance == null && text.Text != id && current != label &&
             !(text.Name == "mnuText" && text.Text is "Flow (FlowMap)" or "Math (MathX)")) return true;
         if (text.MaxWidth != width) text.MaxWidth = width;
-        if (current == label && text.Inlines.Count >= 2 &&
-            LayoutWidths.TryGetValue(text, out var previous) && previous.Value == width) return true;
-        LayoutWidths.GetOrCreateValue(text).Value = width;
         var split = label.LastIndexOf('（');
         if (split < 1) return true;
         var chinese = label[..split];
         var english = label[split..];
-        var size = Math.Max(9, text.FontSize - 1);
         var face = new Typeface(text.FontFamily,text.FontStyle,text.FontWeight,text.FontStretch);
         double Measure(string s, double em) => new FormattedText(s, CultureInfo.CurrentUICulture,
             FlowDirection.LeftToRight, face, em, Secondary, VisualTreeHelper.GetDpi(text).PixelsPerDip).WidthIncludingTrailingWhitespace;
+        var graphTitle = text.Name == "PART_MainContent";
+        var size = FitEnglishSize(english, width, text.FontSize - 2, Measure);
+        var layout = TitleLayouts.GetOrCreateValue(text);
+        if (current == label && text.Inlines.Count >= 2 &&
+            layout.Label == label && layout.Width == width && layout.FontSize == text.FontSize &&
+            layout.EnglishSize == size && layout.GraphTitle == graphTitle)
+        {
+            if (graphTitle)
+                EnsureGraphTitleLayout(text, label, width, size, text.FontSize);
+            return true;
+        }
+
+        LayoutWidths.GetOrCreateValue(text).Value = width;
         bool wrap = Measure(chinese, text.FontSize) + Measure(english, size) + 3 > width;
-        if (text.Name == "PART_MainContent") text.Margin = new Thickness(50, wrap ? 5 : 14, 25, 0);
-        text.TextTrimming = TextTrimming.None;
-        text.TextWrapping = TextWrapping.Wrap;
+        if (graphTitle)
+            EnsureGraphTitleLayout(text, label, width, size, text.FontSize);
+        else
+        {
+            if (text.Name == "PART_MainContent") text.Margin = new Thickness(50, wrap ? 5 : 14, 25, 0);
+            text.TextTrimming = TextTrimming.None;
+            text.TextWrapping = TextWrapping.Wrap;
+            layout.Label = label;
+            layout.Width = width;
+            layout.FontSize = text.FontSize;
+            layout.EnglishSize = size;
+            layout.GraphTitle = false;
+        }
         text.Inlines.Clear();
         text.Inlines.Add(new Run(chinese));
-        if (wrap) text.Inlines.Add(new LineBreak());
+        if (graphTitle || wrap) text.Inlines.Add(new LineBreak());
         text.Inlines.Add(new Run(english) { FontSize = size, Foreground = Secondary, FontWeight = FontWeights.Normal });
         return true;
     }

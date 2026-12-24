@@ -1,0 +1,138 @@
+{
+  "packageVersion": "1.1.10",
+  "gaeaVersion": "3.0.0.3000",
+  "edition": "社区版，隔离副本",
+  "zip": "362239177C506A44C5F73206CFCE327C4B34CD5DEBA5D009A0DFA4FDB479AB15",
+  "hookSha256": "1A91735E0CDD43BEFBCEA819D11E4118955E19E538C676F4ED7293FEAD33A6ED",
+  "uiKeys": 5655,
+  "runtimeAssertions": 25,
+  "documentedNodes": 176,
+  "createdNodeTypes": 171,
+  "missingFromRuntime": [
+    "CutNoise",
+    "FileSequence",
+    "MacroName",
+    "Pond",
+    "SpectralEmbedder"
+  ],
+  "aliases": {
+    "Flow": "FlowMap",
+    "Math": "MathX"
+  },
+  "shortcodeRows": 171,
+  "nodeScan": {
+    "menu": 859,
+    "ListBox": 207,
+    "editor": 166,
+    "DropdownX": 41,
+    "ComboBox": 1
+  },
+  "menuScan": {
+    "roots": 31,
+    "submenus": 14,
+    "emptyCaptures": 0,
+    "itemOccurrences": 430,
+    "view2D": [
+      "二维视图",
+      "保存图像…",
+      "测量工具",
+      "显示标尺与比例尺",
+      "显示测量工具",
+      "蒙版增强",
+      "无",
+      "自动色阶",
+      "均衡化",
+      "蒙版配色",
+      "灰度",
+      "热成像",
+      "红白",
+      "蓝白",
+      "光谱"
+    ],
+    "modifiers": [
+      "影响程度",
+      "差值",
+      "按坡度生成蒙版",
+      "按高度生成蒙版",
+      "钳制",
+      "截断",
+      "均衡化",
+      "强化",
+      "幂",
+      "模糊",
+      "中值滤波",
+      "扭曲",
+      "阈值",
+      "匹配高度"
+    ]
+  },
+  "settingsPages": [
+    "General",
+    "TabPaths",
+    "Toolbox",
+    "Graph",
+    "Node",
+    "Customize",
+    "Build",
+    "Cache",
+    "Viewport",
+    "Navigation",
+    "Compute",
+    "Advanced"
+  ],
+  "dockPanels": [
+    "资源浏览器",
+    "变量",
+    "读数",
+    "连接",
+    "属性",
+    "构建",
+    "资源"
+  ],
+  "migrationReport": {
+    "Combine": 2,
+    "Precipitation": 2,
+    "Texture": 1,
+    "added": 6,
+    "all": 12,
+    "attention": 1,
+    "clear": 12,
+    "dummy": 0,
+    "empty": "没有匹配项，请尝试其他关键词或筛选条件。",
+    "link699": 1,
+    "overflow": 0,
+    "ports": [
+      "新增输入端口“降水”。",
+      "新增输入端口“降水”。",
+      "新增输入端口“纹理”。",
+      "新增输入端口“高度”。",
+      "新增输入端口“自定义”。",
+      "新增输出端口“边界”。"
+    ],
+    "removed": 0,
+    "source": "Realistic Mountain.terrain",
+    "success": 1,
+    "xyzxyzxyz": 0,
+    "合并": 2,
+    "合并 #699": 1
+  },
+  "checks": [
+    "通过界面检查工具展开菜单和选项，采集可见文字，核对菜单非空、节点类型和快捷码。计数包含重复控件，不代表独立翻译数。",
+    "在示例地形中依次添加 14 个修改器，检查内部参数，复测按高度生成蒙版中的扭曲项。",
+    "检查适用的属性标签是否超宽；对二维视图、修改器菜单和快捷码表另作截图核对。",
+    "最终安装包复测菜单、快捷码、翻译解析、安装、检查、异常词典拒绝、修复和恢复英文。",
+    "验证全部 176 个节点标题：中文一行、英文一行、英文不再折行、标题高度不超过节点卡片。"
+  ],
+  "limits": [
+    "本次节点切换、右键、设置和排版检查分多轮完成。不是每个组合、分辨率或加载瞬间的逐像素验证。",
+    "五个文档节点不在当前节点库及快捷码表中，无法创建。专业版标题使用翻译用例验证，专业版独占界面未实测。",
+    "未执行外部提交、授权变更、所有文件对话框与故障路径。保留双语节点名、快捷码、品牌、文件格式、占位符及用户数据。"
+  ],
+  "nodeTitleLayout": {
+    "documentedNodes": 176,
+    "twoLineTitles": 176,
+    "singleLineEnglish": 0,
+    "overflow": 0,
+    "checkedBy": "Test-NodeTitleLayout.ps1"
+  }
+}

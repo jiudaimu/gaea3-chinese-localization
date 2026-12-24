@@ -1,7 +1,7 @@
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $gaeaVersion = '3.0.0.3000'
-$localizationVersion = '1.1.9'
+$localizationVersion = '1.1.10'
 $packagePattern = "Gaea-$gaeaVersion-*-v$localizationVersion.zip"
 $workspace = (Resolve-Path "$PSScriptRoot\..\..").Path
 $stage = Join-Path $workspace ('.tmp-zh-test-' + [Guid]::NewGuid().ToString('N'))
