@@ -70,26 +70,29 @@ internal static class Program
 
         var app = new Application();
         var panel = new StackPanel();
-        var cases = new List<(NodeCard Card, TextBlock Title, string Id)>();
+        var cases = new List<(NodeCard Card, TextBlock Title, string Id, string Template)>();
         foreach (var id in ids)
         {
-            var card = new NodeCard
+            foreach (var template in new[] { "PART_MainContent", "PART_Name2" })
             {
-                Width = 260,
-                Height = 100,
-                Margin = new Thickness(2),
-            };
-            var grid = new Grid();
-            var title = new TextBlock
-            {
-                Name = "PART_MainContent",
-                FontSize = 24,
-                DataContext = Activator.CreateInstance(BuildNodeType(id)),
-            };
-            grid.Children.Add(title);
-            card.Child = grid;
-            panel.Children.Add(card);
-            cases.Add((card, title, id));
+                var card = new NodeCard
+                {
+                    Width = 260,
+                    Height = 100,
+                    Margin = new Thickness(2),
+                };
+                var grid = new Grid();
+                var title = new TextBlock
+                {
+                    Name = template,
+                    FontSize = 24,
+                    DataContext = Activator.CreateInstance(BuildNodeType(id)),
+                };
+                grid.Children.Add(title);
+                card.Child = grid;
+                panel.Children.Add(card);
+                cases.Add((card, title, id, template));
+            }
         }
 
         var window = new Window
@@ -112,7 +115,8 @@ internal static class Program
                 }
                 catch (Exception error)
                 {
-                    failures.Add($"{item.Id}: invoke {error.GetBaseException().GetType().Name}");
+                    failures.Add(
+                        $"{item.Id}/{item.Template}: invoke {error.GetBaseException().GetType().Name}");
                     continue;
                 }
 
@@ -120,10 +124,10 @@ internal static class Program
                 var lineBreaks = item.Title.Inlines.OfType<LineBreak>().Count();
                 if (item.Title.TextWrapping != TextWrapping.NoWrap || lineBreaks != 1)
                     failures.Add(
-                        $"{item.Id}: wrapping={item.Title.TextWrapping}, breaks={lineBreaks}");
+                        $"{item.Id}/{item.Template}: wrapping={item.Title.TextWrapping}, breaks={lineBreaks}");
                 if (item.Title.MinHeight <= 0 || item.Card.MinHeight < item.Title.MinHeight)
                     failures.Add(
-                        $"{item.Id}: titleMin={item.Title.MinHeight:0.##}, cardMin={item.Card.MinHeight:0.##}");
+                        $"{item.Id}/{item.Template}: titleMin={item.Title.MinHeight:0.##}, cardMin={item.Card.MinHeight:0.##}");
                 var englishRun = item.Title.Inlines.OfType<Run>().Last();
                 var typeface = new Typeface(
                     item.Title.FontFamily,
@@ -141,10 +145,10 @@ internal static class Program
                     .WidthIncludingTrailingWhitespace;
                 if (englishWidth > item.Title.MaxWidth - 6)
                     failures.Add(
-                        $"{item.Id}: englishWidth={englishWidth:0.##}, maxWidth={item.Title.MaxWidth:0.##}");
+                        $"{item.Id}/{item.Template}: englishWidth={englishWidth:0.##}, maxWidth={item.Title.MaxWidth:0.##}");
                 if (item.Title.ActualHeight > item.Card.ActualHeight + 0.1)
                     failures.Add(
-                        $"{item.Id}: title={item.Title.ActualHeight:0.##}, card={item.Card.ActualHeight:0.##}");
+                        $"{item.Id}/{item.Template}: title={item.Title.ActualHeight:0.##}, card={item.Card.ActualHeight:0.##}");
             }
 
             Console.WriteLine($"nodes={cases.Count}; failures={failures.Count}");

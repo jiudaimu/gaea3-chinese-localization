@@ -68,6 +68,8 @@ internal static partial class Gaea3Localization
     private static void LibraryResized(object sender, SizeChangedEventArgs e) => SizeLibrary((UniformGrid)sender);
 
     private const double GraphTitleWidth = 155;
+    private static bool IsGraphTitle(TextBlock text) =>
+        text.Name is "PART_MainContent" or "PART_Name2";
 
     private sealed class TitleLayoutState
     {
@@ -157,12 +159,12 @@ internal static partial class Gaea3Localization
         string? id = null;
         object? instance = null;
         double width = double.PositiveInfinity;
-        bool graph = text.Name is "PART_MainContent" or "PART_Name2";
+        bool graph = IsGraphTitle(text);
         if (graph && text.DataContext != null)
         {
             instance = text.DataContext;
             id = instance.GetType().Name;
-            if (text.Name == "PART_MainContent") width = GraphTitleWidth;
+            width = GraphTitleWidth;
         }
         else if (text.Name == "mnuText" && Ancestor(text,"MenuItem")?.Name == "mnuFamily")
         {
@@ -231,7 +233,7 @@ internal static partial class Gaea3Localization
         var face = new Typeface(text.FontFamily,text.FontStyle,text.FontWeight,text.FontStretch);
         double Measure(string s, double em) => new FormattedText(s, CultureInfo.CurrentUICulture,
             FlowDirection.LeftToRight, face, em, Secondary, VisualTreeHelper.GetDpi(text).PixelsPerDip).WidthIncludingTrailingWhitespace;
-        var graphTitle = text.Name == "PART_MainContent";
+        var graphTitle = IsGraphTitle(text);
         var size = FitEnglishSize(english, width, text.FontSize - 2, Measure);
         var layout = TitleLayouts.GetOrCreateValue(text);
         if (current == label && text.Inlines.Count >= 2 &&
@@ -249,7 +251,7 @@ internal static partial class Gaea3Localization
             EnsureGraphTitleLayout(text, label, width, size, text.FontSize);
         else
         {
-            if (text.Name == "PART_MainContent") text.Margin = new Thickness(50, wrap ? 5 : 14, 25, 0);
+            if (IsGraphTitle(text)) text.Margin = new Thickness(50, wrap ? 5 : 14, 25, 0);
             text.TextTrimming = TextTrimming.None;
             text.TextWrapping = TextWrapping.Wrap;
             layout.Label = label;

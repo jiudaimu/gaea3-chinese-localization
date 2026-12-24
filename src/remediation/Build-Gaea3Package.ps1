@@ -2,7 +2,7 @@
 param(
     [string]$Root = '',
     [ValidatePattern('^\d+\.\d+\.\d+$')]
-    [string]$LocalizationVersion = '1.1.10',
+    [string]$LocalizationVersion = '1.1.11',
     [ValidatePattern('^\d+\.\d+\.\d+\.\d+$')]
     [string]$GaeaVersion = '3.0.0.3000',
     [switch]$Build
